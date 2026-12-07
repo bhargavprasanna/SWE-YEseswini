@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/sre-agent/experience-record.schema.json",
+  "title": "SRE Agent Experience Record",
+  "description": "One completed incident run used for audit and later model evaluation.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["experience_id", "run_id", "scenario_id", "occurred_at", "features", "chosen_action", "outcome"],
+  "properties": {
+    "experience_id": { "type": "string", "minLength": 1 },
+    "run_id": { "type": "string", "minLength": 1 },
+    "scenario_id": { "type": "string", "minLength": 1 },
+    "occurred_at": { "type": "string", "format": "date-time" },
+    "features": {
+      "type": "object",
+      "description": "Information available before choosing an action; exclude injected-cause ground truth.",
+      "required": ["service", "signals"],
+      "properties": {
+        "service": { "type": "string", "minLength": 1 },
+        "signals": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "value", "unit"],
+            "properties": {
+              "name": { "type": "string" },
+              "value": { "type": "number" },
+              "unit": { "type": "string" }
+            }
+          }
+        },
+        "diagnosis_id": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "chosen_action": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["action_id", "risk_level", "approval_status"],
+      "properties": {
+        "action_id": { "type": "string" },
+        "risk_level": { "enum": ["R0", "R1", "R2", "R3"] },
+        "approval_status": { "enum": ["not_required", "approved", "rejected"] },
+        "policy_version": { "type": "string" },
+        "predicted_success_probability": { "type": ["number", "null"], "minimum": 0, "maximum": 1 }
+      }
+    },
+    "outcome": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "recovery_time_seconds", "diagnosis_correct"],
+      "properties": {
+        "status": { "enum": ["success", "failure", "inconclusive"] },
+        "recovery_time_seconds": { "type": ["number", "null"], "minimum": 0 },
+        "diagnosis_correct": { "type": ["boolean", "null"] },
+        "notes": { "type": "string" }
+      }
+    }
+  }
+}

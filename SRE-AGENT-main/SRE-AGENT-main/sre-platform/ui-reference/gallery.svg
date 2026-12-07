@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1240" viewBox="0 0 1680 1240">
+<style>
+text{font-family:Inter,'Segoe UI',Arial,sans-serif;fill:#23362e}.bg{fill:#f4f7f4}.side{fill:#153d32}.top{fill:#fff}.card{fill:#fff;stroke:#dfe8e1;stroke-width:1}.navtext{font-size:13px;fill:#d6e5db}.navactive{fill:#294f42}.brand{font-size:16px;font-weight:800;letter-spacing:1.5px;fill:#f1faf4}.smallcap{font-size:10px;letter-spacing:1.4px;fill:#8eac9c}.title{font-size:20px;font-weight:700;fill:#173d32}.label{font-size:10px;letter-spacing:1px;fill:#75837b}.value{font-size:25px;font-weight:750;fill:#173d32}.sub{font-size:11px;fill:#77847c}.ctitle{font-size:14px;font-weight:700;fill:#173d32}.body{font-size:12px;fill:#34463d}.tiny{font-size:10px;fill:#78867e}.green{fill:#2f805f}.teal{fill:#287f83}.button{fill:#2f805f}.button2{fill:#287f83}.buttonLight{fill:#fff;stroke:#d8e3da}.buttonText{fill:#fff;font-size:11px;font-weight:700}.btnlighttext{fill:#28513e;font-size:11px;font-weight:700}.pill{fill:#e7f3e9}.pilltext{fill:#28674a;font-size:10px;font-weight:700}.warnpill{fill:#fff1d9}.warntext{fill:#97651c;font-size:10px;font-weight:700}.rule{stroke:#e8eee9;stroke-width:1}.mono{font-family:Consolas,monospace;font-size:10px}.headerpill{fill:#e5f2e8}.headertext{fill:#28694b;font-size:11px;font-weight:700}.barbg{fill:#edf2ed}.bar{fill:#78b493}.rowtext{font-size:11px}.headcell{font-size:9px;letter-spacing:.7px;fill:#78857e;font-weight:700}.rolebox{fill:#e8efe9}.roleactive{fill:#fff;stroke:#dce6dd;stroke-width:1}.roletext{font-size:10px;font-weight:700;fill:#617066}.roleactiveText{fill:#183d32}.tabactive{fill:#e6f0e8}.tabtext{font-size:11px;font-weight:650;fill:#617168}.tabactiveText{fill:#173d32}.badge{fill:#153d32}.avatar{fill:#c3e1cf}.avatarText{font-size:12px;font-weight:800;fill:#153d32}.darklog{fill:#173a30}.logtext{font-family:Consolas,monospace;font-size:10px;fill:#dcebe1}.logwarn{fill:#ffd17b}.logerr{fill:#ff9f91}
+</style><rect x="0" y="0" width="1680" height="1240" rx="0" class="bg"/>
+<text x="48" y="52" text-anchor="start" class="title">SRE-AGENT  ·  ROLE UI REFERENCE SET</text>
+<text x="48" y="82" text-anchor="start" class="sub">Static design previews based on the current console and its viewer, operator, and admin access rules.</text>
+<text x="48" y="135" text-anchor="start" class="ctitle">Viewer</text>
+<image href="viewer-incident-operations.svg" x="48" y="151" width="510" height="342" preserveAspectRatio="xMidYMid meet"/>
+<rect x="48" y="151" width="510" height="342" rx="8" fill="none" stroke="#d7e2d9"/>
+<text x="54" y="512" text-anchor="start" class="tiny">Incident Operations</text>
+<image href="viewer-benchmarks-ml.svg" x="588" y="151" width="510" height="342" preserveAspectRatio="xMidYMid meet"/>
+<rect x="588" y="151" width="510" height="342" rx="8" fill="none" stroke="#d7e2d9"/>
+<text x="594" y="512" text-anchor="start" class="tiny">Benchmarks Ml</text>
+<image href="viewer-audit-trail-logs.svg" x="1128" y="151" width="510" height="342" preserveAspectRatio="xMidYMid meet"/>
+<rect x="1128" y="151" width="510" height="342" rx="8" fill="none" stroke="#d7e2d9"/>
+<text x="1134" y="512" text-anchor="start" class="tiny">Audit Trail Logs</text>
+<text x="48" y="500" text-anchor="start" class="ctitle">Operator</text>
+<image href="operator-incident-operations.svg" x="48" y="516" width="510" height="342" preserveAspectRatio="xMidYMid meet"/>
+<rect x="48" y="516" width="510" height="342" rx="8" fill="none" stroke="#d7e2d9"/>
+<text x="54" y="877" text-anchor="start" class="tiny">Incident Operations</text>
+<image href="operator-benchmarks-ml.svg" x="588" y="516" width="510" height="342" preserveAspectRatio="xMidYMid meet"/>
+<rect x="588" y="516" width="510" height="342" rx="8" fill="none" stroke="#d7e2d9"/>
+<text x="594" y="877" text-anchor="start" class="tiny">Benchmarks Ml</text>
+<image href="operator-audit-trail-logs.svg" x="1128" y="516" width="510" height="342" preserveAspectRatio="xMidYMid meet"/>
+<rect x="1128" y="516" width="510" height="342" rx="8" fill="none" stroke="#d7e2d9"/>
+<text x="1134" y="877" text-anchor="start" class="tiny">Audit Trail Logs</text>
+<text x="48" y="865" text-anchor="start" class="ctitle">Admin</text>
+<image href="admin-incident-operations.svg" x="48" y="881" width="510" height="342" preserveAspectRatio="xMidYMid meet"/>
+<rect x="48" y="881" width="510" height="342" rx="8" fill="none" stroke="#d7e2d9"/>
+<text x="54" y="1242" text-anchor="start" class="tiny">Incident Operations</text>
+<image href="admin-benchmarks-ml.svg" x="588" y="881" width="510" height="342" preserveAspectRatio="xMidYMid meet"/>
+<rect x="588" y="881" width="510" height="342" rx="8" fill="none" stroke="#d7e2d9"/>
+<text x="594" y="1242" text-anchor="start" class="tiny">Benchmarks Ml</text>
+<image href="admin-audit-trail-logs.svg" x="1128" y="881" width="510" height="342" preserveAspectRatio="xMidYMid meet"/>
+<rect x="1128" y="881" width="510" height="342" rx="8" fill="none" stroke="#d7e2d9"/>
+<text x="1134" y="1242" text-anchor="start" class="tiny">Audit Trail Logs</text>
+</svg>

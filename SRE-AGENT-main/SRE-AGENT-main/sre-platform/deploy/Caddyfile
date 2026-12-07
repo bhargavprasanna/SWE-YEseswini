@@ -1,0 +1,18 @@
+# Public entry point: one HTTPS address for the page and the API.
+# SITE_ADDRESS comes from .env (e.g. sre-demo.duckdns.org). Caddy gets and renews the certificate itself.
+{$SITE_ADDRESS} {
+	encode gzip
+
+	# API and fault endpoints. flush_interval -1 keeps the live telemetry stream (SSE) flowing.
+	@api path /api/* /_test/* /health
+	handle @api {
+		reverse_proxy api:8000 {
+			flush_interval -1
+		}
+	}
+
+	# Everything else is the static frontend. /metrics and /docs are deliberately not exposed.
+	handle {
+		reverse_proxy frontend:80
+	}
+}

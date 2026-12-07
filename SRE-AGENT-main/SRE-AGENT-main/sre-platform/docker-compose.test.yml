@@ -1,0 +1,9 @@
+# Publishes Postgres and Redis on loopback so `pytest` on the host can reach them.
+# Used by `make test`:  docker compose -f docker-compose.yml -f docker-compose.test.yml up -d db cache
+services:
+  db:
+    ports:
+      - "127.0.0.1:5432:5432"
+  cache:
+    ports:
+      - "127.0.0.1:6379:6379"

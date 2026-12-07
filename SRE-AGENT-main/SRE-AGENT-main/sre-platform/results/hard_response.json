@@ -1,0 +1,82 @@
+﻿{
+    "status":  "completed",
+    "breadth_suite_id":  "hard-breadth-0ec087",
+    "drift_suite_id":  "hard-drift-4c4526",
+    "csv_exported":  "/app/results/benchmark_hard.csv",
+    "episodes_executed":  672,
+    "errors":  0,
+    "per_policy_quick_view":  {
+                                  "runbook":  {
+                                                  "episodes":  120,
+                                                  "successes":  100,
+                                                  "errors":  0
+                                              },
+                                  "ml_ranker":  {
+                                                    "episodes":  120,
+                                                    "successes":  93,
+                                                    "errors":  0
+                                                },
+                                  "ucb_bandit":  {
+                                                     "episodes":  120,
+                                                     "successes":  115,
+                                                     "errors":  0
+                                                 },
+                                  "oracle":  {
+                                                 "episodes":  120,
+                                                 "successes":  120,
+                                                 "errors":  0
+                                             },
+                                  "naive_cheapest":  {
+                                                         "episodes":  120,
+                                                         "successes":  54,
+                                                         "errors":  0
+                                                     },
+                                  "runbook_escalating":  {
+                                                             "episodes":  24,
+                                                             "successes":  19,
+                                                             "errors":  0
+                                                         },
+                                  "ml_ranker_retrained":  {
+                                                              "episodes":  24,
+                                                              "successes":  8,
+                                                              "errors":  0
+                                                          },
+                                  "ucb_bandit_discounted":  {
+                                                                "episodes":  24,
+                                                                "successes":  23,
+                                                                "errors":  0
+                                                            }
+                              },
+    "runbook_updates_made":  [
+                                 {
+                                     "symptom":  "cache:cache_unavailable",
+                                     "old":  "restore_cache_connection",
+                                     "new":  "restart_cache_service"
+                                 }
+                             ],
+    "ml_retrain_events":  [
+                              {
+                                  "after_episode":  8,
+                                  "model_version":  "logreg-interactions-v3 (N=63)",
+                                  "rows":  64
+                              },
+                              {
+                                  "after_episode":  16,
+                                  "model_version":  "logreg-interactions-v3 (N=79)",
+                                  "rows":  80
+                              }
+                          ],
+    "config":  {
+                   "breadth_reps":  8,
+                   "drift_pre_reps":  8,
+                   "drift_post_reps":  16,
+                   "max_attempts":  2,
+                   "retry_mode":  "allow_repeat",
+                   "noise_drop_prob":  0.3,
+                   "noise_decoy_prob":  0.25,
+                   "ml_retrain_interval":  8,
+                   "runbook_escalation_threshold":  5,
+                   "ucb_discount_gamma":  0.85
+               },
+    "safety_note":  "Actions ran only against the local Compose fault switches and sandbox tools; the suite explicitly approved R1/R2 actions for this automated local benchmark. Never point this route at a production service."
+}

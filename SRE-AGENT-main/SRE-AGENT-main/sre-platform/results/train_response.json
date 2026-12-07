@@ -1,0 +1,979 @@
+﻿{
+    "status":  "completed",
+    "model_metrics":  {
+                          "model_version":  "logreg-interactions-v3 (N=51)",
+                          "trained_at":  "2026-12-04T00:52:40.193867+00:00",
+                          "sample_count":  51,
+                          "uses_evidence_match_shortcut":  false,
+                          "feature_count":  53,
+                          "class_balance":  {
+                                                "success_count":  27,
+                                                "failure_count":  24,
+                                                "success_ratio":  0.5294,
+                                                "balanced_weight_success":  0.944,
+                                                "balanced_weight_failure":  1.062
+                                            },
+                          "evaluation_method":  "grouped_leave_one_scenario_out",
+                          "duplicates_dropped":  0,
+                          "stratified_kfold_out_of_fold":  {
+                                                               "accuracy":  0.9412,
+                                                               "roc_auc":  0.9151,
+                                                               "brier_score":  0.0888
+                                                           },
+                          "evaluation_note":  "Zero hand-coded evidence-match shortcut: uses raw telemetry, generic tool metadata, and pairwise log x action interactions. strict_leave_one_scenario_out tests unseen-scenario transfer.",
+                          "accuracy":  0.4314,
+                          "precision":  0.45,
+                          "recall":  0.3333,
+                          "f1_score":  0.383,
+                          "roc_auc":  0.4645,
+                          "brier_score":  0.4066,
+                          "expected_calibration_error":  0.4098,
+                          "calibration_curve":  [
+                                                    {
+                                                        "bin":  "0.0 - 0.2",
+                                                        "count":  18,
+                                                        "mean_predicted_prob":  0.0952,
+                                                        "actual_success_rate":  0.5556,
+                                                        "calibration_gap":  0.4604
+                                                    },
+                                                    {
+                                                        "bin":  "0.2 - 0.4",
+                                                        "count":  13,
+                                                        "mean_predicted_prob":  0.2706,
+                                                        "actual_success_rate":  0.6154,
+                                                        "calibration_gap":  0.3448
+                                                    },
+                                                    {
+                                                        "bin":  "0.4 - 0.6",
+                                                        "count":  2,
+                                                        "mean_predicted_prob":  0.5278,
+                                                        "actual_success_rate":  1.0,
+                                                        "calibration_gap":  0.4722
+                                                    },
+                                                    {
+                                                        "bin":  "0.6 - 0.8",
+                                                        "count":  11,
+                                                        "mean_predicted_prob":  0.7104,
+                                                        "actual_success_rate":  0.6364,
+                                                        "calibration_gap":  0.074
+                                                    },
+                                                    {
+                                                        "bin":  "0.8 - 1.0",
+                                                        "count":  7,
+                                                        "mean_predicted_prob":  0.9105,
+                                                        "actual_success_rate":  0.0,
+                                                        "calibration_gap":  0.9105
+                                                    }
+                                                ],
+                          "strict_leave_one_scenario_out":  {
+                                                                "n":  51,
+                                                                "accuracy":  0.4314,
+                                                                "precision":  0.45,
+                                                                "recall":  0.3333,
+                                                                "f1_score":  0.383,
+                                                                "roc_auc":  0.4645,
+                                                                "brier_score":  0.4066,
+                                                                "expected_calibration_error":  0.4098,
+                                                                "calibration_curve":  [
+                                                                                          {
+                                                                                              "bin":  "0.0 - 0.2",
+                                                                                              "count":  18,
+                                                                                              "mean_predicted_prob":  0.0952,
+                                                                                              "actual_success_rate":  0.5556,
+                                                                                              "calibration_gap":  0.4604
+                                                                                          },
+                                                                                          {
+                                                                                              "bin":  "0.2 - 0.4",
+                                                                                              "count":  13,
+                                                                                              "mean_predicted_prob":  0.2706,
+                                                                                              "actual_success_rate":  0.6154,
+                                                                                              "calibration_gap":  0.3448
+                                                                                          },
+                                                                                          {
+                                                                                              "bin":  "0.4 - 0.6",
+                                                                                              "count":  2,
+                                                                                              "mean_predicted_prob":  0.5278,
+                                                                                              "actual_success_rate":  1.0,
+                                                                                              "calibration_gap":  0.4722
+                                                                                          },
+                                                                                          {
+                                                                                              "bin":  "0.6 - 0.8",
+                                                                                              "count":  11,
+                                                                                              "mean_predicted_prob":  0.7104,
+                                                                                              "actual_success_rate":  0.6364,
+                                                                                              "calibration_gap":  0.074
+                                                                                          },
+                                                                                          {
+                                                                                              "bin":  "0.8 - 1.0",
+                                                                                              "count":  7,
+                                                                                              "mean_predicted_prob":  0.9105,
+                                                                                              "actual_success_rate":  0.0,
+                                                                                              "calibration_gap":  0.9105
+                                                                                          }
+                                                                                      ]
+                                                            },
+                          "ablation_without_interaction_features":  {
+                                                                        "stratified_kfold":  {
+                                                                                                 "n":  51,
+                                                                                                 "accuracy":  0.8627,
+                                                                                                 "precision":  0.8333,
+                                                                                                 "recall":  0.9259,
+                                                                                                 "f1_score":  0.8772,
+                                                                                                 "roc_auc":  0.8488,
+                                                                                                 "brier_score":  0.1499,
+                                                                                                 "expected_calibration_error":  0.1088,
+                                                                                                 "calibration_curve":  [
+                                                                                                                           {
+                                                                                                                               "bin":  "0.0 - 0.2",
+                                                                                                                               "count":  10,
+                                                                                                                               "mean_predicted_prob":  0.094,
+                                                                                                                               "actual_success_rate":  0.1,
+                                                                                                                               "calibration_gap":  0.006
+                                                                                                                           },
+                                                                                                                           {
+                                                                                                                               "bin":  "0.2 - 0.4",
+                                                                                                                               "count":  8,
+                                                                                                                               "mean_predicted_prob":  0.3042,
+                                                                                                                               "actual_success_rate":  0.125,
+                                                                                                                               "calibration_gap":  0.1792
+                                                                                                                           },
+                                                                                                                           {
+                                                                                                                               "bin":  "0.4 - 0.6",
+                                                                                                                               "count":  7,
+                                                                                                                               "mean_predicted_prob":  0.5129,
+                                                                                                                               "actual_success_rate":  0.4286,
+                                                                                                                               "calibration_gap":  0.0843
+                                                                                                                           },
+                                                                                                                           {
+                                                                                                                               "bin":  "0.6 - 0.8",
+                                                                                                                               "count":  16,
+                                                                                                                               "mean_predicted_prob":  0.6955,
+                                                                                                                               "actual_success_rate":  0.875,
+                                                                                                                               "calibration_gap":  0.1795
+                                                                                                                           },
+                                                                                                                           {
+                                                                                                                               "bin":  "0.8 - 1.0",
+                                                                                                                               "count":  10,
+                                                                                                                               "mean_predicted_prob":  0.8591,
+                                                                                                                               "actual_success_rate":  0.8,
+                                                                                                                               "calibration_gap":  0.0591
+                                                                                                                           }
+                                                                                                                       ]
+                                                                                             },
+                                                                        "leave_one_scenario_out":  {
+                                                                                                       "n":  51,
+                                                                                                       "accuracy":  0.3922,
+                                                                                                       "precision":  0.3889,
+                                                                                                       "recall":  0.2593,
+                                                                                                       "f1_score":  0.3111,
+                                                                                                       "roc_auc":  0.4769,
+                                                                                                       "brier_score":  0.4144,
+                                                                                                       "expected_calibration_error":  0.4299,
+                                                                                                       "calibration_curve":  [
+                                                                                                                                 {
+                                                                                                                                     "bin":  "0.0 - 0.2",
+                                                                                                                                     "count":  19,
+                                                                                                                                     "mean_predicted_prob":  0.1153,
+                                                                                                                                     "actual_success_rate":  0.4737,
+                                                                                                                                     "calibration_gap":  0.3584
+                                                                                                                                 },
+                                                                                                                                 {
+                                                                                                                                     "bin":  "0.2 - 0.4",
+                                                                                                                                     "count":  14,
+                                                                                                                                     "mean_predicted_prob":  0.3139,
+                                                                                                                                     "actual_success_rate":  0.7857,
+                                                                                                                                     "calibration_gap":  0.4718
+                                                                                                                                 },
+                                                                                                                                 {
+                                                                                                                                     "bin":  "0.4 - 0.6",
+                                                                                                                                     "count":  0,
+                                                                                                                                     "mean_predicted_prob":  null,
+                                                                                                                                     "actual_success_rate":  null,
+                                                                                                                                     "calibration_gap":  null
+                                                                                                                                 },
+                                                                                                                                 {
+                                                                                                                                     "bin":  "0.6 - 0.8",
+                                                                                                                                     "count":  3,
+                                                                                                                                     "mean_predicted_prob":  0.7054,
+                                                                                                                                     "actual_success_rate":  0.6667,
+                                                                                                                                     "calibration_gap":  0.0387
+                                                                                                                                 },
+                                                                                                                                 {
+                                                                                                                                     "bin":  "0.8 - 1.0",
+                                                                                                                                     "count":  15,
+                                                                                                                                     "mean_predicted_prob":  0.893,
+                                                                                                                                     "actual_success_rate":  0.3333,
+                                                                                                                                     "calibration_gap":  0.5597
+                                                                                                                                 }
+                                                                                                                             ]
+                                                                                                   }
+                                                                    },
+                          "train_set_metrics":  {
+                                                    "accuracy":  1.0,
+                                                    "roc_auc":  1.0,
+                                                    "brier_score":  0.0309
+                                                },
+                          "top_feature_coefficients":  [
+                                                           {
+                                                               "feature":  "action_targets_diagnosed_component",
+                                                               "coefficient":  1.9523
+                                                           },
+                                                           {
+                                                               "feature":  "log_slow_route_present__x__act_is_disable_latency",
+                                                               "coefficient":  1.4086
+                                                           },
+                                                           {
+                                                               "feature":  "log_cache_partial_present__x__act_is_flush_cache",
+                                                               "coefficient":  1.3486
+                                                           },
+                                                           {
+                                                               "feature":  "log_api_500_present__x__act_is_clear_error",
+                                                               "coefficient":  1.3207
+                                                           },
+                                                           {
+                                                               "feature":  "log_cache_partial_present",
+                                                               "coefficient":  1.2728
+                                                           },
+                                                           {
+                                                               "feature":  "log_db_error_present__x__act_is_restore_db",
+                                                               "coefficient":  1.045
+                                                           }
+                                                       ]
+                      },
+    "remediation_summary":  {
+                                "total_remediation_runs":  56,
+                                "class_imbalance":  {
+                                                        "success_count":  32,
+                                                        "failure_count":  24,
+                                                        "inconclusive_count":  0,
+                                                        "proposed_not_executed_count":  0,
+                                                        "positive_class_ratio":  0.5714
+                                                    },
+                                "naive_cheapest_baseline":  {
+                                                                "count":  20,
+                                                                "success_rate":  0.8,
+                                                                "wilson_95_ci":  [
+                                                                                     0.584,
+                                                                                     0.9193
+                                                                                 ],
+                                                                "mean_mttr_seconds":  8.63
+                                                            },
+                                "ml_ranker_guided":  {
+                                                         "count":  6,
+                                                         "success_rate":  0.8333,
+                                                         "wilson_95_ci":  [
+                                                                              0.4365,
+                                                                              0.9699
+                                                                          ],
+                                                         "mean_mttr_seconds":  7.46
+                                                     },
+                                "exploration_runs_excluded_from_baseline":  {
+                                                                                "count":  30,
+                                                                                "success_rate":  0.3667,
+                                                                                "wilson_95_ci":  [
+                                                                                                     0.2187,
+                                                                                                     0.5449
+                                                                                                 ],
+                                                                                "mean_mttr_seconds":  7.79
+                                                                            },
+                                "ml_model":  {
+                                                 "model_version":  "logreg-interactions-v3 (N=51)",
+                                                 "trained_at":  "2026-12-04T00:52:40.193867+00:00",
+                                                 "sample_count":  51,
+                                                 "uses_evidence_match_shortcut":  false,
+                                                 "feature_count":  53,
+                                                 "class_balance":  {
+                                                                       "success_count":  27,
+                                                                       "failure_count":  24,
+                                                                       "success_ratio":  0.5294,
+                                                                       "balanced_weight_success":  0.944,
+                                                                       "balanced_weight_failure":  1.062
+                                                                   },
+                                                 "evaluation_method":  "grouped_leave_one_scenario_out",
+                                                 "duplicates_dropped":  0,
+                                                 "stratified_kfold_out_of_fold":  {
+                                                                                      "accuracy":  0.9412,
+                                                                                      "roc_auc":  0.9151,
+                                                                                      "brier_score":  0.0888
+                                                                                  },
+                                                 "evaluation_note":  "Zero hand-coded evidence-match shortcut: uses raw telemetry, generic tool metadata, and pairwise log x action interactions. strict_leave_one_scenario_out tests unseen-scenario transfer.",
+                                                 "accuracy":  0.4314,
+                                                 "precision":  0.45,
+                                                 "recall":  0.3333,
+                                                 "f1_score":  0.383,
+                                                 "roc_auc":  0.4645,
+                                                 "brier_score":  0.4066,
+                                                 "expected_calibration_error":  0.4098,
+                                                 "calibration_curve":  [
+                                                                           {
+                                                                               "bin":  "0.0 - 0.2",
+                                                                               "count":  18,
+                                                                               "mean_predicted_prob":  0.0952,
+                                                                               "actual_success_rate":  0.5556,
+                                                                               "calibration_gap":  0.4604
+                                                                           },
+                                                                           {
+                                                                               "bin":  "0.2 - 0.4",
+                                                                               "count":  13,
+                                                                               "mean_predicted_prob":  0.2706,
+                                                                               "actual_success_rate":  0.6154,
+                                                                               "calibration_gap":  0.3448
+                                                                           },
+                                                                           {
+                                                                               "bin":  "0.4 - 0.6",
+                                                                               "count":  2,
+                                                                               "mean_predicted_prob":  0.5278,
+                                                                               "actual_success_rate":  1.0,
+                                                                               "calibration_gap":  0.4722
+                                                                           },
+                                                                           {
+                                                                               "bin":  "0.6 - 0.8",
+                                                                               "count":  11,
+                                                                               "mean_predicted_prob":  0.7104,
+                                                                               "actual_success_rate":  0.6364,
+                                                                               "calibration_gap":  0.074
+                                                                           },
+                                                                           {
+                                                                               "bin":  "0.8 - 1.0",
+                                                                               "count":  7,
+                                                                               "mean_predicted_prob":  0.9105,
+                                                                               "actual_success_rate":  0.0,
+                                                                               "calibration_gap":  0.9105
+                                                                           }
+                                                                       ],
+                                                 "strict_leave_one_scenario_out":  {
+                                                                                       "n":  51,
+                                                                                       "accuracy":  0.4314,
+                                                                                       "precision":  0.45,
+                                                                                       "recall":  0.3333,
+                                                                                       "f1_score":  0.383,
+                                                                                       "roc_auc":  0.4645,
+                                                                                       "brier_score":  0.4066,
+                                                                                       "expected_calibration_error":  0.4098,
+                                                                                       "calibration_curve":  [
+                                                                                                                 {
+                                                                                                                     "bin":  "0.0 - 0.2",
+                                                                                                                     "count":  18,
+                                                                                                                     "mean_predicted_prob":  0.0952,
+                                                                                                                     "actual_success_rate":  0.5556,
+                                                                                                                     "calibration_gap":  0.4604
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "bin":  "0.2 - 0.4",
+                                                                                                                     "count":  13,
+                                                                                                                     "mean_predicted_prob":  0.2706,
+                                                                                                                     "actual_success_rate":  0.6154,
+                                                                                                                     "calibration_gap":  0.3448
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "bin":  "0.4 - 0.6",
+                                                                                                                     "count":  2,
+                                                                                                                     "mean_predicted_prob":  0.5278,
+                                                                                                                     "actual_success_rate":  1.0,
+                                                                                                                     "calibration_gap":  0.4722
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "bin":  "0.6 - 0.8",
+                                                                                                                     "count":  11,
+                                                                                                                     "mean_predicted_prob":  0.7104,
+                                                                                                                     "actual_success_rate":  0.6364,
+                                                                                                                     "calibration_gap":  0.074
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "bin":  "0.8 - 1.0",
+                                                                                                                     "count":  7,
+                                                                                                                     "mean_predicted_prob":  0.9105,
+                                                                                                                     "actual_success_rate":  0.0,
+                                                                                                                     "calibration_gap":  0.9105
+                                                                                                                 }
+                                                                                                             ]
+                                                                                   },
+                                                 "ablation_without_interaction_features":  {
+                                                                                               "stratified_kfold":  {
+                                                                                                                        "n":  51,
+                                                                                                                        "accuracy":  0.8627,
+                                                                                                                        "precision":  0.8333,
+                                                                                                                        "recall":  0.9259,
+                                                                                                                        "f1_score":  0.8772,
+                                                                                                                        "roc_auc":  0.8488,
+                                                                                                                        "brier_score":  0.1499,
+                                                                                                                        "expected_calibration_error":  0.1088,
+                                                                                                                        "calibration_curve":  [
+                                                                                                                                                  {
+                                                                                                                                                      "bin":  "0.0 - 0.2",
+                                                                                                                                                      "count":  10,
+                                                                                                                                                      "mean_predicted_prob":  0.094,
+                                                                                                                                                      "actual_success_rate":  0.1,
+                                                                                                                                                      "calibration_gap":  0.006
+                                                                                                                                                  },
+                                                                                                                                                  {
+                                                                                                                                                      "bin":  "0.2 - 0.4",
+                                                                                                                                                      "count":  8,
+                                                                                                                                                      "mean_predicted_prob":  0.3042,
+                                                                                                                                                      "actual_success_rate":  0.125,
+                                                                                                                                                      "calibration_gap":  0.1792
+                                                                                                                                                  },
+                                                                                                                                                  {
+                                                                                                                                                      "bin":  "0.4 - 0.6",
+                                                                                                                                                      "count":  7,
+                                                                                                                                                      "mean_predicted_prob":  0.5129,
+                                                                                                                                                      "actual_success_rate":  0.4286,
+                                                                                                                                                      "calibration_gap":  0.0843
+                                                                                                                                                  },
+                                                                                                                                                  {
+                                                                                                                                                      "bin":  "0.6 - 0.8",
+                                                                                                                                                      "count":  16,
+                                                                                                                                                      "mean_predicted_prob":  0.6955,
+                                                                                                                                                      "actual_success_rate":  0.875,
+                                                                                                                                                      "calibration_gap":  0.1795
+                                                                                                                                                  },
+                                                                                                                                                  {
+                                                                                                                                                      "bin":  "0.8 - 1.0",
+                                                                                                                                                      "count":  10,
+                                                                                                                                                      "mean_predicted_prob":  0.8591,
+                                                                                                                                                      "actual_success_rate":  0.8,
+                                                                                                                                                      "calibration_gap":  0.0591
+                                                                                                                                                  }
+                                                                                                                                              ]
+                                                                                                                    },
+                                                                                               "leave_one_scenario_out":  {
+                                                                                                                              "n":  51,
+                                                                                                                              "accuracy":  0.3922,
+                                                                                                                              "precision":  0.3889,
+                                                                                                                              "recall":  0.2593,
+                                                                                                                              "f1_score":  0.3111,
+                                                                                                                              "roc_auc":  0.4769,
+                                                                                                                              "brier_score":  0.4144,
+                                                                                                                              "expected_calibration_error":  0.4299,
+                                                                                                                              "calibration_curve":  [
+                                                                                                                                                        {
+                                                                                                                                                            "bin":  "0.0 - 0.2",
+                                                                                                                                                            "count":  19,
+                                                                                                                                                            "mean_predicted_prob":  0.1153,
+                                                                                                                                                            "actual_success_rate":  0.4737,
+                                                                                                                                                            "calibration_gap":  0.3584
+                                                                                                                                                        },
+                                                                                                                                                        {
+                                                                                                                                                            "bin":  "0.2 - 0.4",
+                                                                                                                                                            "count":  14,
+                                                                                                                                                            "mean_predicted_prob":  0.3139,
+                                                                                                                                                            "actual_success_rate":  0.7857,
+                                                                                                                                                            "calibration_gap":  0.4718
+                                                                                                                                                        },
+                                                                                                                                                        {
+                                                                                                                                                            "bin":  "0.4 - 0.6",
+                                                                                                                                                            "count":  0,
+                                                                                                                                                            "mean_predicted_prob":  null,
+                                                                                                                                                            "actual_success_rate":  null,
+                                                                                                                                                            "calibration_gap":  null
+                                                                                                                                                        },
+                                                                                                                                                        {
+                                                                                                                                                            "bin":  "0.6 - 0.8",
+                                                                                                                                                            "count":  3,
+                                                                                                                                                            "mean_predicted_prob":  0.7054,
+                                                                                                                                                            "actual_success_rate":  0.6667,
+                                                                                                                                                            "calibration_gap":  0.0387
+                                                                                                                                                        },
+                                                                                                                                                        {
+                                                                                                                                                            "bin":  "0.8 - 1.0",
+                                                                                                                                                            "count":  15,
+                                                                                                                                                            "mean_predicted_prob":  0.893,
+                                                                                                                                                            "actual_success_rate":  0.3333,
+                                                                                                                                                            "calibration_gap":  0.5597
+                                                                                                                                                        }
+                                                                                                                                                    ]
+                                                                                                                          }
+                                                                                           },
+                                                 "train_set_metrics":  {
+                                                                           "accuracy":  1.0,
+                                                                           "roc_auc":  1.0,
+                                                                           "brier_score":  0.0309
+                                                                       },
+                                                 "top_feature_coefficients":  [
+                                                                                  {
+                                                                                      "feature":  "action_targets_diagnosed_component",
+                                                                                      "coefficient":  1.9523
+                                                                                  },
+                                                                                  {
+                                                                                      "feature":  "log_slow_route_present__x__act_is_disable_latency",
+                                                                                      "coefficient":  1.4086
+                                                                                  },
+                                                                                  {
+                                                                                      "feature":  "log_cache_partial_present__x__act_is_flush_cache",
+                                                                                      "coefficient":  1.3486
+                                                                                  },
+                                                                                  {
+                                                                                      "feature":  "log_api_500_present__x__act_is_clear_error",
+                                                                                      "coefficient":  1.3207
+                                                                                  },
+                                                                                  {
+                                                                                      "feature":  "log_cache_partial_present",
+                                                                                      "coefficient":  1.2728
+                                                                                  },
+                                                                                  {
+                                                                                      "feature":  "log_db_error_present__x__act_is_restore_db",
+                                                                                      "coefficient":  1.045
+                                                                                  }
+                                                                              ]
+                                             },
+                                "recent_remediations":  [
+                                                            {
+                                                                "remediation_id":  "rem-fab23951",
+                                                                "run_id":  "run-partial-cache-degradation-e550f26e",
+                                                                "scenario_id":  "partial_cache_degradation",
+                                                                "policy_mode":  "ml_ranker",
+                                                                "chosen_action_id":  "restore_cache_connection",
+                                                                "risk_level":  "R2",
+                                                                "approval_status":  "approved",
+                                                                "predicted_success_prob":  0.9257,
+                                                                "predicted_mttr_seconds":  7.03,
+                                                                "outcome_status":  "success",
+                                                                "actual_mttr_seconds":  5.21,
+                                                                "created_at":  "2026-12-04T00:53:15.251813+00:00"
+                                                            },
+                                                            {
+                                                                "remediation_id":  "rem-e03fc337",
+                                                                "run_id":  "run-api-error-spike-93f3f47e",
+                                                                "scenario_id":  "api_error_spike",
+                                                                "policy_mode":  "ml_ranker",
+                                                                "chosen_action_id":  "clear_api_error_switch",
+                                                                "risk_level":  "R1",
+                                                                "approval_status":  "approved",
+                                                                "predicted_success_prob":  0.8611,
+                                                                "predicted_mttr_seconds":  4.86,
+                                                                "outcome_status":  "success",
+                                                                "actual_mttr_seconds":  3.86,
+                                                                "created_at":  "2026-12-04T00:53:09.855589+00:00"
+                                                            },
+                                                            {
+                                                                "remediation_id":  "rem-1753b14e",
+                                                                "run_id":  "run-cache-unavailable-37979d56",
+                                                                "scenario_id":  "cache_unavailable",
+                                                                "policy_mode":  "ml_ranker",
+                                                                "chosen_action_id":  "restore_cache_connection",
+                                                                "risk_level":  "R2",
+                                                                "approval_status":  "approved",
+                                                                "predicted_success_prob":  0.685,
+                                                                "predicted_mttr_seconds":  5.44,
+                                                                "outcome_status":  "success",
+                                                                "actual_mttr_seconds":  5.38,
+                                                                "created_at":  "2026-12-04T00:53:04.641214+00:00"
+                                                            },
+                                                            {
+                                                                "remediation_id":  "rem-4ded5ba7",
+                                                                "run_id":  "run-database-unavailable-6e408664",
+                                                                "scenario_id":  "database_unavailable",
+                                                                "policy_mode":  "ml_ranker",
+                                                                "chosen_action_id":  "restore_database_connection",
+                                                                "risk_level":  "R2",
+                                                                "approval_status":  "approved",
+                                                                "predicted_success_prob":  0.8946,
+                                                                "predicted_mttr_seconds":  5.15,
+                                                                "outcome_status":  "success",
+                                                                "actual_mttr_seconds":  5.56,
+                                                                "created_at":  "2026-12-04T00:52:58.937905+00:00"
+                                                            },
+                                                            {
+                                                                "remediation_id":  "rem-0ec0284d",
+                                                                "run_id":  "run-api-latency-ed295752",
+                                                                "scenario_id":  "api_latency",
+                                                                "policy_mode":  "ml_ranker",
+                                                                "chosen_action_id":  "disable_api_latency_switch",
+                                                                "risk_level":  "R1",
+                                                                "approval_status":  "approved",
+                                                                "predicted_success_prob":  0.8423,
+                                                                "predicted_mttr_seconds":  16.81,
+                                                                "outcome_status":  "success",
+                                                                "actual_mttr_seconds":  17.3,
+                                                                "created_at":  "2026-12-04T00:52:52.809730+00:00"
+                                                            },
+                                                            {
+                                                                "remediation_id":  "rem-9651e489",
+                                                                "run_id":  "run-partial-cache-degradation-61ca04bb",
+                                                                "scenario_id":  "partial_cache_degradation",
+                                                                "policy_mode":  "exploration",
+                                                                "chosen_action_id":  "restore_cache_connection",
+                                                                "risk_level":  "R2",
+                                                                "approval_status":  "approved",
+                                                                "predicted_success_prob":  0.5,
+                                                                "predicted_mttr_seconds":  5.1,
+                                                                "outcome_status":  "success",
+                                                                "actual_mttr_seconds":  5.74,
+                                                                "created_at":  "2026-12-04T00:52:35.230983+00:00"
+                                                            },
+                                                            {
+                                                                "remediation_id":  "rem-7e3186fd",
+                                                                "run_id":  "run-api-error-spike-060e05a0",
+                                                                "scenario_id":  "api_error_spike",
+                                                                "policy_mode":  "exploration",
+                                                                "chosen_action_id":  "disable_api_latency_switch",
+                                                                "risk_level":  "R1",
+                                                                "approval_status":  "approved",
+                                                                "predicted_success_prob":  0.5,
+                                                                "predicted_mttr_seconds":  4.2,
+                                                                "outcome_status":  "failure",
+                                                                "actual_mttr_seconds":  null,
+                                                                "created_at":  "2026-12-04T00:52:29.426616+00:00"
+                                                            },
+                                                            {
+                                                                "remediation_id":  "rem-93866206",
+                                                                "run_id":  "run-cache-unavailable-83048f53",
+                                                                "scenario_id":  "cache_unavailable",
+                                                                "policy_mode":  "exploration",
+                                                                "chosen_action_id":  "query_health_and_logs",
+                                                                "risk_level":  "R0",
+                                                                "approval_status":  "not_required",
+                                                                "predicted_success_prob":  0.5,
+                                                                "predicted_mttr_seconds":  2.0,
+                                                                "outcome_status":  "failure",
+                                                                "actual_mttr_seconds":  null,
+                                                                "created_at":  "2026-12-04T00:52:25.350215+00:00"
+                                                            },
+                                                            {
+                                                                "remediation_id":  "rem-f593a7d6",
+                                                                "run_id":  "run-database-unavailable-7fe1872c",
+                                                                "scenario_id":  "database_unavailable",
+                                                                "policy_mode":  "exploration",
+                                                                "chosen_action_id":  "query_health_and_logs",
+                                                                "risk_level":  "R0",
+                                                                "approval_status":  "not_required",
+                                                                "predicted_success_prob":  0.5,
+                                                                "predicted_mttr_seconds":  2.0,
+                                                                "outcome_status":  "failure",
+                                                                "actual_mttr_seconds":  null,
+                                                                "created_at":  "2026-12-04T00:52:21.718998+00:00"
+                                                            },
+                                                            {
+                                                                "remediation_id":  "rem-45e3943c",
+                                                                "run_id":  "run-api-latency-2f314bb3",
+                                                                "scenario_id":  "api_latency",
+                                                                "policy_mode":  "exploration",
+                                                                "chosen_action_id":  "clear_api_error_switch",
+                                                                "risk_level":  "R1",
+                                                                "approval_status":  "approved",
+                                                                "predicted_success_prob":  0.5,
+                                                                "predicted_mttr_seconds":  3.8,
+                                                                "outcome_status":  "failure",
+                                                                "actual_mttr_seconds":  null,
+                                                                "created_at":  "2026-12-04T00:51:36.376615+00:00"
+                                                            },
+                                                            {
+                                                                "remediation_id":  "rem-987d9844",
+                                                                "run_id":  "run-partial-cache-degradation-b1c28eec",
+                                                                "scenario_id":  "partial_cache_degradation",
+                                                                "policy_mode":  "exploration",
+                                                                "chosen_action_id":  "flush_cache_hot_keys",
+                                                                "risk_level":  "R1",
+                                                                "approval_status":  "approved",
+                                                                "predicted_success_prob":  0.5,
+                                                                "predicted_mttr_seconds":  2.5,
+                                                                "outcome_status":  "success",
+                                                                "actual_mttr_seconds":  8.22,
+                                                                "created_at":  "2026-12-04T00:51:18.091288+00:00"
+                                                            },
+                                                            {
+                                                                "remediation_id":  "rem-a9895dce",
+                                                                "run_id":  "run-api-error-spike-a8294dfb",
+                                                                "scenario_id":  "api_error_spike",
+                                                                "policy_mode":  "exploration",
+                                                                "chosen_action_id":  "restore_database_connection",
+                                                                "risk_level":  "R2",
+                                                                "approval_status":  "approved",
+                                                                "predicted_success_prob":  0.5,
+                                                                "predicted_mttr_seconds":  6.5,
+                                                                "outcome_status":  "failure",
+                                                                "actual_mttr_seconds":  null,
+                                                                "created_at":  "2026-12-04T00:51:11.096468+00:00"
+                                                            },
+                                                            {
+                                                                "remediation_id":  "rem-cd468b91",
+                                                                "run_id":  "run-cache-unavailable-640e7cbc",
+                                                                "scenario_id":  "cache_unavailable",
+                                                                "policy_mode":  "exploration",
+                                                                "chosen_action_id":  "restore_database_connection",
+                                                                "risk_level":  "R2",
+                                                                "approval_status":  "approved",
+                                                                "predicted_success_prob":  0.5,
+                                                                "predicted_mttr_seconds":  6.5,
+                                                                "outcome_status":  "failure",
+                                                                "actual_mttr_seconds":  null,
+                                                                "created_at":  "2026-12-04T00:51:06.829010+00:00"
+                                                            },
+                                                            {
+                                                                "remediation_id":  "rem-397a97eb",
+                                                                "run_id":  "run-database-unavailable-b9299837",
+                                                                "scenario_id":  "database_unavailable",
+                                                                "policy_mode":  "exploration",
+                                                                "chosen_action_id":  "restore_database_connection",
+                                                                "risk_level":  "R2",
+                                                                "approval_status":  "approved",
+                                                                "predicted_success_prob":  0.5,
+                                                                "predicted_mttr_seconds":  6.5,
+                                                                "outcome_status":  "success",
+                                                                "actual_mttr_seconds":  3.89,
+                                                                "created_at":  "2026-12-04T00:51:02.788923+00:00"
+                                                            },
+                                                            {
+                                                                "remediation_id":  "rem-798e2fcd",
+                                                                "run_id":  "run-api-latency-d82d7da8",
+                                                                "scenario_id":  "api_latency",
+                                                                "policy_mode":  "exploration",
+                                                                "chosen_action_id":  "disable_api_latency_switch",
+                                                                "risk_level":  "R1",
+                                                                "approval_status":  "approved",
+                                                                "predicted_success_prob":  0.5,
+                                                                "predicted_mttr_seconds":  4.2,
+                                                                "outcome_status":  "success",
+                                                                "actual_mttr_seconds":  15.7,
+                                                                "created_at":  "2026-12-04T00:50:58.556395+00:00"
+                                                            }
+                                                        ],
+                                "recent_audit_logs":  [
+                                                          {
+                                                              "id":  170,
+                                                              "run_id":  "run-partial-cache-degradation-e550f26e",
+                                                              "remediation_id":  "rem-fab23951",
+                                                              "event_stage":  "verification_completed",
+                                                              "actor":  "service-token",
+                                                              "policy_version":  "ml_ranker:logreg-interactions-v3 (N=51)",
+                                                              "details":  {
+                                                                              "action_id":  "restore_cache_connection",
+                                                                              "outcome_status":  "success",
+                                                                              "actual_mttr_seconds":  5.21,
+                                                                              "verification_passed":  true
+                                                                          },
+                                                              "occurred_at":  "2026-12-04T00:53:18.371276+00:00"
+                                                          },
+                                                          {
+                                                              "id":  169,
+                                                              "run_id":  "run-partial-cache-degradation-e550f26e",
+                                                              "remediation_id":  "rem-fab23951",
+                                                              "event_stage":  "action_approved_and_executing",
+                                                              "actor":  "service-token",
+                                                              "policy_version":  "ml_ranker:logreg-interactions-v3 (N=51)",
+                                                              "details":  {
+                                                                              "action_id":  "restore_cache_connection",
+                                                                              "namespace":  "staging-local-sandbox",
+                                                                              "risk_level":  "R2",
+                                                                              "approval_status":  "approved",
+                                                                              "predicted_mttr_seconds":  7.03,
+                                                                              "predicted_success_probability":  0.9257
+                                                                          },
+                                                              "occurred_at":  "2026-12-04T00:53:15.311492+00:00"
+                                                          },
+                                                          {
+                                                              "id":  168,
+                                                              "run_id":  "run-partial-cache-degradation-e550f26e",
+                                                              "remediation_id":  "rem-fab23951",
+                                                              "event_stage":  "candidates_proposed",
+                                                              "actor":  "service-token",
+                                                              "policy_version":  "ml_ranker:logreg-interactions-v3 (N=51)",
+                                                              "details":  {
+                                                                              "risk_level":  "R2",
+                                                                              "diagnosis_id":  "diag-ea092b7f",
+                                                                              "chosen_action_id":  "restore_cache_connection",
+                                                                              "diagnosed_component":  "cache",
+                                                                              "predicted_mttr_seconds":  7.03,
+                                                                              "predicted_success_probability":  0.9257
+                                                                          },
+                                                              "occurred_at":  "2026-12-04T00:53:15.271907+00:00"
+                                                          },
+                                                          {
+                                                              "id":  167,
+                                                              "run_id":  "run-api-error-spike-93f3f47e",
+                                                              "remediation_id":  "rem-e03fc337",
+                                                              "event_stage":  "verification_completed",
+                                                              "actor":  "service-token",
+                                                              "policy_version":  "ml_ranker:logreg-interactions-v3 (N=51)",
+                                                              "details":  {
+                                                                              "action_id":  "clear_api_error_switch",
+                                                                              "outcome_status":  "success",
+                                                                              "actual_mttr_seconds":  3.86,
+                                                                              "verification_passed":  true
+                                                                          },
+                                                              "occurred_at":  "2026-12-04T00:53:13.048776+00:00"
+                                                          },
+                                                          {
+                                                              "id":  166,
+                                                              "run_id":  "run-api-error-spike-93f3f47e",
+                                                              "remediation_id":  "rem-e03fc337",
+                                                              "event_stage":  "action_approved_and_executing",
+                                                              "actor":  "service-token",
+                                                              "policy_version":  "ml_ranker:logreg-interactions-v3 (N=51)",
+                                                              "details":  {
+                                                                              "action_id":  "clear_api_error_switch",
+                                                                              "namespace":  "staging-local-sandbox",
+                                                                              "risk_level":  "R1",
+                                                                              "approval_status":  "approved",
+                                                                              "predicted_mttr_seconds":  4.86,
+                                                                              "predicted_success_probability":  0.8611
+                                                                          },
+                                                              "occurred_at":  "2026-12-04T00:53:09.915468+00:00"
+                                                          },
+                                                          {
+                                                              "id":  165,
+                                                              "run_id":  "run-api-error-spike-93f3f47e",
+                                                              "remediation_id":  "rem-e03fc337",
+                                                              "event_stage":  "candidates_proposed",
+                                                              "actor":  "service-token",
+                                                              "policy_version":  "ml_ranker:logreg-interactions-v3 (N=51)",
+                                                              "details":  {
+                                                                              "risk_level":  "R1",
+                                                                              "diagnosis_id":  "diag-f2bb963b",
+                                                                              "chosen_action_id":  "clear_api_error_switch",
+                                                                              "diagnosed_component":  "api",
+                                                                              "predicted_mttr_seconds":  4.86,
+                                                                              "predicted_success_probability":  0.8611
+                                                                          },
+                                                              "occurred_at":  "2026-12-04T00:53:09.877551+00:00"
+                                                          },
+                                                          {
+                                                              "id":  164,
+                                                              "run_id":  "run-cache-unavailable-37979d56",
+                                                              "remediation_id":  "rem-1753b14e",
+                                                              "event_stage":  "verification_completed",
+                                                              "actor":  "service-token",
+                                                              "policy_version":  "ml_ranker:logreg-interactions-v3 (N=51)",
+                                                              "details":  {
+                                                                              "action_id":  "restore_cache_connection",
+                                                                              "outcome_status":  "success",
+                                                                              "actual_mttr_seconds":  5.38,
+                                                                              "verification_passed":  true
+                                                                          },
+                                                              "occurred_at":  "2026-12-04T00:53:09.087425+00:00"
+                                                          },
+                                                          {
+                                                              "id":  163,
+                                                              "run_id":  "run-cache-unavailable-37979d56",
+                                                              "remediation_id":  "rem-1753b14e",
+                                                              "event_stage":  "action_approved_and_executing",
+                                                              "actor":  "service-token",
+                                                              "policy_version":  "ml_ranker:logreg-interactions-v3 (N=51)",
+                                                              "details":  {
+                                                                              "action_id":  "restore_cache_connection",
+                                                                              "namespace":  "staging-local-sandbox",
+                                                                              "risk_level":  "R2",
+                                                                              "approval_status":  "approved",
+                                                                              "predicted_mttr_seconds":  5.44,
+                                                                              "predicted_success_probability":  0.685
+                                                                          },
+                                                              "occurred_at":  "2026-12-04T00:53:04.775906+00:00"
+                                                          },
+                                                          {
+                                                              "id":  162,
+                                                              "run_id":  "run-cache-unavailable-37979d56",
+                                                              "remediation_id":  "rem-1753b14e",
+                                                              "event_stage":  "candidates_proposed",
+                                                              "actor":  "service-token",
+                                                              "policy_version":  "ml_ranker:logreg-interactions-v3 (N=51)",
+                                                              "details":  {
+                                                                              "risk_level":  "R2",
+                                                                              "diagnosis_id":  "diag-580eb9f4",
+                                                                              "chosen_action_id":  "restore_cache_connection",
+                                                                              "diagnosed_component":  "cache",
+                                                                              "predicted_mttr_seconds":  5.44,
+                                                                              "predicted_success_probability":  0.685
+                                                                          },
+                                                              "occurred_at":  "2026-12-04T00:53:04.690781+00:00"
+                                                          },
+                                                          {
+                                                              "id":  161,
+                                                              "run_id":  "run-database-unavailable-6e408664",
+                                                              "remediation_id":  "rem-4ded5ba7",
+                                                              "event_stage":  "verification_completed",
+                                                              "actor":  "service-token",
+                                                              "policy_version":  "ml_ranker:logreg-interactions-v3 (N=51)",
+                                                              "details":  {
+                                                                              "action_id":  "restore_database_connection",
+                                                                              "outcome_status":  "success",
+                                                                              "actual_mttr_seconds":  5.56,
+                                                                              "verification_passed":  true
+                                                                          },
+                                                              "occurred_at":  "2026-12-04T00:53:03.544861+00:00"
+                                                          },
+                                                          {
+                                                              "id":  160,
+                                                              "run_id":  "run-database-unavailable-6e408664",
+                                                              "remediation_id":  "rem-4ded5ba7",
+                                                              "event_stage":  "action_approved_and_executing",
+                                                              "actor":  "service-token",
+                                                              "policy_version":  "ml_ranker:logreg-interactions-v3 (N=51)",
+                                                              "details":  {
+                                                                              "action_id":  "restore_database_connection",
+                                                                              "namespace":  "staging-local-sandbox",
+                                                                              "risk_level":  "R2",
+                                                                              "approval_status":  "approved",
+                                                                              "predicted_mttr_seconds":  5.15,
+                                                                              "predicted_success_probability":  0.8946
+                                                                          },
+                                                              "occurred_at":  "2026-12-04T00:52:59.059626+00:00"
+                                                          },
+                                                          {
+                                                              "id":  159,
+                                                              "run_id":  "run-database-unavailable-6e408664",
+                                                              "remediation_id":  "rem-4ded5ba7",
+                                                              "event_stage":  "candidates_proposed",
+                                                              "actor":  "service-token",
+                                                              "policy_version":  "ml_ranker:logreg-interactions-v3 (N=51)",
+                                                              "details":  {
+                                                                              "risk_level":  "R2",
+                                                                              "diagnosis_id":  "diag-1611eb2a",
+                                                                              "chosen_action_id":  "restore_database_connection",
+                                                                              "diagnosed_component":  "database",
+                                                                              "predicted_mttr_seconds":  5.15,
+                                                                              "predicted_success_probability":  0.8946
+                                                                          },
+                                                              "occurred_at":  "2026-12-04T00:52:58.999939+00:00"
+                                                          },
+                                                          {
+                                                              "id":  158,
+                                                              "run_id":  "run-api-latency-ed295752",
+                                                              "remediation_id":  "rem-0ec0284d",
+                                                              "event_stage":  "verification_completed",
+                                                              "actor":  "service-token",
+                                                              "policy_version":  "ml_ranker:logreg-interactions-v3 (N=51)",
+                                                              "details":  {
+                                                                              "action_id":  "disable_api_latency_switch",
+                                                                              "outcome_status":  "success",
+                                                                              "actual_mttr_seconds":  17.3,
+                                                                              "verification_passed":  true
+                                                                          },
+                                                              "occurred_at":  "2026-12-04T00:52:57.754893+00:00"
+                                                          },
+                                                          {
+                                                              "id":  157,
+                                                              "run_id":  "run-api-latency-ed295752",
+                                                              "remediation_id":  "rem-0ec0284d",
+                                                              "event_stage":  "action_approved_and_executing",
+                                                              "actor":  "service-token",
+                                                              "policy_version":  "ml_ranker:logreg-interactions-v3 (N=51)",
+                                                              "details":  {
+                                                                              "action_id":  "disable_api_latency_switch",
+                                                                              "namespace":  "staging-local-sandbox",
+                                                                              "risk_level":  "R1",
+                                                                              "approval_status":  "approved",
+                                                                              "predicted_mttr_seconds":  16.81,
+                                                                              "predicted_success_probability":  0.8423
+                                                                          },
+                                                              "occurred_at":  "2026-12-04T00:52:52.968566+00:00"
+                                                          },
+                                                          {
+                                                              "id":  156,
+                                                              "run_id":  "run-api-latency-ed295752",
+                                                              "remediation_id":  "rem-0ec0284d",
+                                                              "event_stage":  "candidates_proposed",
+                                                              "actor":  "service-token",
+                                                              "policy_version":  "ml_ranker:logreg-interactions-v3 (N=51)",
+                                                              "details":  {
+                                                                              "risk_level":  "R1",
+                                                                              "diagnosis_id":  "diag-af8cb944",
+                                                                              "chosen_action_id":  "disable_api_latency_switch",
+                                                                              "diagnosed_component":  "api",
+                                                                              "predicted_mttr_seconds":  16.81,
+                                                                              "predicted_success_probability":  0.8423
+                                                                          },
+                                                              "occurred_at":  "2026-12-04T00:52:52.876408+00:00"
+                                                          }
+                                                      ]
+                            }
+}

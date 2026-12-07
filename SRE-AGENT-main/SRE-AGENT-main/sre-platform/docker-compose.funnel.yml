@@ -1,0 +1,21 @@
+# Overlay for Tailscale Funnel (or any tunnel that terminates HTTPS for you).
+#   docker compose -f docker-compose.yml -f docker-compose.funnel.yml up -d --build
+#   tailscale funnel 8088
+# Caddy listens on plain HTTP, bound to localhost only; the tunnel adds HTTPS and publishes it.
+# Port 8088 (not 8080): the frontend treats :8080 as local dev mode and would call localhost:8000.
+services:
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8088:8088"
+    environment:
+      SITE_ADDRESS: ":8088"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+    depends_on:
+      - api
+      - frontend
+
+  api:
+    restart: unless-stopped

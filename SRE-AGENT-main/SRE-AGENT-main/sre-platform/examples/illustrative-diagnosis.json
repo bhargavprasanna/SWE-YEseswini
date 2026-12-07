@@ -1,0 +1,13 @@
+{
+  "diagnosis_id": "demo-diagnosis-001",
+  "run_id": "demo-api-latency-001",
+  "summary": "The API is responding much more slowly than its stated normal baseline, while the observed 5xx rate remains low. The evidence does not identify the underlying source of the delay.",
+  "root_cause": {
+    "component": "api",
+    "cause": "Elevated API response latency; the available signals are insufficient to determine whether the delay originates in the API, database, cache, or another dependency."
+  },
+  "confidence": 0.45,
+  "evidence_refs": ["metric-api-p95", "metric-api-errors", "log-api-route"],
+  "alternative_hypotheses": ["Slow API handler", "Slow downstream dependency"],
+  "limitations": ["Only one time window is provided.", "No database or cache latency signals are included.", "The log line identifies a slow route but not why it was slow."]
+}

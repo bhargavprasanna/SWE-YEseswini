@@ -1,0 +1,8 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Allow Prometheus metric identifiers containing 'api' (false positives for generic-api-key)"
+regexes = [
+  '''prom[-_]api[-_][a-z0-9_-]+''',
+]

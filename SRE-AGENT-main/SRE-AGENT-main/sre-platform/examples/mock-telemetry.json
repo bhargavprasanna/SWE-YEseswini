@@ -1,0 +1,10 @@
+{
+  "run_id": "demo-api-latency-001",
+  "service": "api",
+  "observed_at": "2026-10-24T10:00:00Z",
+  "signals": [
+    { "evidence_id": "metric-api-p95", "kind": "metric", "name": "http_request_duration_p95_ms", "value": 1450, "unit": "ms", "normal_baseline": 180 },
+    { "evidence_id": "metric-api-errors", "kind": "metric", "name": "http_5xx_rate_percent", "value": 0.2, "unit": "percent", "normal_baseline": 0.1 },
+    { "evidence_id": "log-api-route", "kind": "log", "name": "slow_request", "value": "GET /api/summary took 1.5 seconds", "unit": "text" }
+  ]
+}

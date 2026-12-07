@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<style>
+text{font-family:Inter,'Segoe UI',Arial,sans-serif;fill:#23362e}.bg{fill:#f4f7f4}.side{fill:#153d32}.top{fill:#fff}.card{fill:#fff;stroke:#dfe8e1;stroke-width:1}.navtext{font-size:13px;fill:#d6e5db}.navactive{fill:#294f42}.brand{font-size:16px;font-weight:800;letter-spacing:1.5px;fill:#f1faf4}.smallcap{font-size:10px;letter-spacing:1.4px;fill:#8eac9c}.title{font-size:20px;font-weight:700;fill:#173d32}.label{font-size:10px;letter-spacing:1px;fill:#75837b}.value{font-size:25px;font-weight:750;fill:#173d32}.sub{font-size:11px;fill:#77847c}.ctitle{font-size:14px;font-weight:700;fill:#173d32}.body{font-size:12px;fill:#34463d}.tiny{font-size:10px;fill:#78867e}.green{fill:#2f805f}.teal{fill:#287f83}.button{fill:#2f805f}.button2{fill:#287f83}.buttonLight{fill:#fff;stroke:#d8e3da}.buttonText{fill:#fff;font-size:11px;font-weight:700}.btnlighttext{fill:#28513e;font-size:11px;font-weight:700}.pill{fill:#e7f3e9}.pilltext{fill:#28674a;font-size:10px;font-weight:700}.warnpill{fill:#fff1d9}.warntext{fill:#97651c;font-size:10px;font-weight:700}.rule{stroke:#e8eee9;stroke-width:1}.mono{font-family:Consolas,monospace;font-size:10px}.headerpill{fill:#e5f2e8}.headertext{fill:#28694b;font-size:11px;font-weight:700}.barbg{fill:#edf2ed}.bar{fill:#78b493}.rowtext{font-size:11px}.headcell{font-size:9px;letter-spacing:.7px;fill:#78857e;font-weight:700}.rolebox{fill:#e8efe9}.roleactive{fill:#fff;stroke:#dce6dd;stroke-width:1}.roletext{font-size:10px;font-weight:700;fill:#617066}.roleactiveText{fill:#183d32}.tabactive{fill:#e6f0e8}.tabtext{font-size:11px;font-weight:650;fill:#617168}.tabactiveText{fill:#173d32}.badge{fill:#153d32}.avatar{fill:#c3e1cf}.avatarText{font-size:12px;font-weight:800;fill:#153d32}.darklog{fill:#173a30}.logtext{font-family:Consolas,monospace;font-size:10px;fill:#dcebe1}.logwarn{fill:#ffd17b}.logerr{fill:#ff9f91}
+</style><rect x="0" y="0" width="1440" height="900" rx="0" class="bg"/>
+<rect x="0" y="0" width="224" height="900" rx="0" class="side"/>
+<circle cx="43" cy="43" r="16" fill="none" stroke="#c8e8d4" stroke-width="2"/><path d="M30 43h8l4-10 7 20 5-10h7" fill="none" stroke="#c8e8d4" stroke-width="2"/>
+<text x="70" y="49" text-anchor="start" class="brand">SRE-AGENT</text>
+<text x="24" y="100" text-anchor="start" class="smallcap">WORKSPACE</text>
+<text x="29" y="144" text-anchor="start" class="navtext">◉</text>
+<text x="54" y="144" text-anchor="start" class="navtext">Incident Operations</text>
+<rect x="12" y="168" width="200" height="40" rx="8" class="navactive"/>
+<text x="29" y="193" text-anchor="start" class="navtext">▥</text>
+<text x="54" y="193" text-anchor="start" class="navtext">Benchmarks &amp; ML</text>
+<text x="29" y="242" text-anchor="start" class="navtext">≋</text>
+<text x="54" y="242" text-anchor="start" class="navtext">Audit Trail &amp; Logs</text>
+<line x1="20" y1="828" x2="204" y2="828" stroke="#3b6053"/>
+<circle cx="42" cy="863" r="17" class="avatar"/>
+<text x="42" y="867" text-anchor="middle" class="avatarText">V</text>
+<text x="68" y="858" text-anchor="start" class="navtext">viewer.sre</text>
+<text x="68" y="876" text-anchor="start" class="smallcap">VIEWER</text>
+<rect x="224" y="0" width="1216" height="76" rx="0" class="top"/>
+<text x="260" y="45" text-anchor="start" class="title">Benchmarks &amp; ML Analytics</text>
+<circle cx="1255" cy="37" r="5" fill="#44a176"/>
+<rect x="1268" y="20" width="139" height="34" rx="17" class="headerpill"/>
+<text x="1337" y="42" text-anchor="middle" class="headertext">200 OK  ·  LIVE</text>
+<text x="260" y="104" text-anchor="start" class="label">ROLE PREVIEW</text>
+<rect x="1190" y="86" width="218" height="38" rx="9" class="rolebox"/>
+<rect x="1194" y="90" width="68" height="30" rx="7" class="roleactive"/>
+<text x="1228" y="110" text-anchor="middle" class="roleactiveText">Viewer</text>
+<text x="1298" y="110" text-anchor="middle" class="roletext">Operator</text>
+<text x="1368" y="110" text-anchor="middle" class="roletext">Admin</text>
+<rect x="260" y="120" width="1148" height="34" rx="7" class="card"/>
+<rect x="260" y="120" width="5" height="34" rx="2" fill="#94671f"/>
+<text x="278" y="142" text-anchor="start" class="tiny">VIEW ONLY  ·  Monitor health, benchmark results and logs. Diagnosis and remediation require an operator account.</text>
+<text x="328" y="190" text-anchor="middle" class="tabtext">Overview</text>
+<rect x="405" y="168" width="136" height="34" rx="7" class="tabactive"/>
+<text x="473" y="190" text-anchor="middle" class="tabactiveText">Benchmarks &amp; ML</text>
+<text x="618" y="190" text-anchor="middle" class="tabtext">Audit Trail &amp; Logs</text>
+<text x="260" y="238" text-anchor="start" class="sub">Saved benchmark results · read only</text>
+<rect x="1290" y="216" width="118" height="34" rx="8" class="buttonLight"/><text x="1349.0" y="238" text-anchor="middle" class="btnlighttext">Refresh Results</text>
+<rect x="260" y="266" width="276" height="111" rx="12" class="card"/>
+<text x="276" y="292" text-anchor="start" class="label">BEST POLICY · SUCCESS</text>
+<text x="276" y="331" text-anchor="start" class="value">95.8%</text>
+<text x="276" y="357" text-anchor="start" class="sub">UCB bandit · 92 / 96</text>
+<rect x="552" y="266" width="276" height="111" rx="12" class="card"/>
+<text x="568" y="292" text-anchor="start" class="label">RUNBOOK BASELINE</text>
+<text x="568" y="331" text-anchor="start" class="value">95.8%</text>
+<text x="568" y="357" text-anchor="start" class="sub">92 / 96 incidents</text>
+<rect x="844" y="266" width="276" height="111" rx="12" class="card"/>
+<text x="860" y="292" text-anchor="start" class="label">ML RANKER</text>
+<text x="860" y="331" text-anchor="start" class="value">88.5%</text>
+<text x="860" y="357" text-anchor="start" class="sub">85 / 96 incidents</text>
+<rect x="1136" y="266" width="276" height="111" rx="12" class="card"/>
+<text x="1152" y="292" text-anchor="start" class="label">MEAN RECOVERY TIME</text>
+<text x="1152" y="331" text-anchor="start" class="value">7.6 s</text>
+<text x="1152" y="357" text-anchor="start" class="sub">successful UCB runs</text>
+<rect x="260" y="394" width="704" height="390" rx="12" class="card"/>
+<rect x="980" y="394" width="428" height="390" rx="12" class="card"/>
+<text x="280" y="423" text-anchor="start" class="ctitle">Policy comparison · hard benchmark</text>
+<text x="280" y="456" text-anchor="start" class="headcell">POLICY</text>
+<text x="475" y="456" text-anchor="start" class="headcell">SUCCESS</text>
+<text x="618" y="456" text-anchor="start" class="headcell">95% CI</text>
+<text x="820" y="456" text-anchor="start" class="headcell">MEAN MTTR</text>
+<line x1="280" y1="472" x2="940" y2="472" class="rule"/>
+<text x="280" y="490" text-anchor="start" class="rowtext">UCB bandit</text>
+<text x="475" y="490" text-anchor="start" class="rowtext">92 / 96 · 95.8%</text>
+<text x="618" y="490" text-anchor="start" class="rowtext">89.8–98.4%</text>
+<text x="820" y="490" text-anchor="start" class="rowtext">7.61 s</text>
+<line x1="280" y1="525" x2="940" y2="525" class="rule"/>
+<text x="280" y="543" text-anchor="start" class="rowtext">Runbook</text>
+<text x="475" y="543" text-anchor="start" class="rowtext">92 / 96 · 95.8%</text>
+<text x="618" y="543" text-anchor="start" class="rowtext">89.8–98.4%</text>
+<text x="820" y="543" text-anchor="start" class="rowtext">7.36 s</text>
+<line x1="280" y1="578" x2="940" y2="578" class="rule"/>
+<text x="280" y="596" text-anchor="start" class="rowtext">ML ranker</text>
+<text x="475" y="596" text-anchor="start" class="rowtext">85 / 96 · 88.5%</text>
+<text x="618" y="596" text-anchor="start" class="rowtext">80.6–93.5%</text>
+<text x="820" y="596" text-anchor="start" class="rowtext">7.03 s</text>
+<line x1="280" y1="631" x2="940" y2="631" class="rule"/>
+<text x="280" y="649" text-anchor="start" class="rowtext">Naive cheapest</text>
+<text x="475" y="649" text-anchor="start" class="rowtext">54 / 96 · 56.2%</text>
+<text x="618" y="649" text-anchor="start" class="rowtext">46.3–65.7%</text>
+<text x="820" y="649" text-anchor="start" class="rowtext">7.63 s</text>
+<text x="280" y="729" text-anchor="start" class="tiny">Live faults · noisy evidence · two-action incidents · drift</text>
+<text x="280" y="752" text-anchor="start" class="tiny">Small scenario sample; intervals are wide.</text>
+<text x="1002" y="423" text-anchor="start" class="ctitle">Recovery success by policy</text>
+<rect x="1020" y="506.56" width="50" height="172.44" rx="6" class="bar"/>
+<text x="1045" y="498.56" text-anchor="middle" class="tiny">95.8%</text>
+<text x="1045" y="699" text-anchor="middle" class="tiny">UCB</text>
+<rect x="1111" y="506.56" width="50" height="172.44" rx="6" class="bar"/>
+<text x="1136" y="498.56" text-anchor="middle" class="tiny">95.8%</text>
+<text x="1136" y="699" text-anchor="middle" class="tiny">Runbook</text>
+<rect x="1202" y="519.7" width="50" height="159.3" rx="6" class="bar"/>
+<text x="1227" y="511.70000000000005" text-anchor="middle" class="tiny">88.5%</text>
+<text x="1227" y="699" text-anchor="middle" class="tiny">ML</text>
+<rect x="1293" y="577.84" width="50" height="101.16" rx="6" class="bar"/>
+<text x="1318" y="569.84" text-anchor="middle" class="tiny">56.2%</text>
+<text x="1318" y="699" text-anchor="middle" class="tiny">Naive</text>
+<text x="1002" y="742" text-anchor="start" class="tiny">Hard benchmark results · 96 incidents per policy</text>
+</svg>

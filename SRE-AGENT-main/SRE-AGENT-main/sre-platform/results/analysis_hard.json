@@ -1,0 +1,1532 @@
+﻿{
+  "csv_path": "results\\benchmark_hard.csv",
+  "reference_policy": "runbook",
+  "excluded_error_episodes": 0,
+  "note_first_attempt": "success_first_attempt is not meaningful for two-action scenarios (one action can never suffice); those are excluded from first-attempt rates.",
+  "breadth": {
+    "overall": {
+      "ml_ranker": {
+        "all_scenarios": {
+          "episodes": 96,
+          "success_final": 85,
+          "success_final_rate": 0.8854,
+          "success_final_wilson_95": [
+            0.8064,
+            0.9348
+          ],
+          "mean_attempts": 1.323,
+          "mean_risk_cost": 2.083,
+          "mean_mttr_seconds_successes": 7.03
+        },
+        "single_action_scenarios": {
+          "episodes": 80,
+          "success_final": 69,
+          "success_final_rate": 0.8625,
+          "success_final_wilson_95": [
+            0.7703,
+            0.9215
+          ],
+          "mean_attempts": 1.188,
+          "mean_risk_cost": 1.8,
+          "mean_mttr_seconds_successes": 6.95,
+          "success_first_attempt": 65,
+          "success_first_attempt_rate": 0.8125,
+          "success_first_attempt_wilson_95": [
+            0.7134,
+            0.8829
+          ]
+        }
+      },
+      "naive_cheapest": {
+        "all_scenarios": {
+          "episodes": 96,
+          "success_final": 54,
+          "success_final_rate": 0.5625,
+          "success_final_wilson_95": [
+            0.4628,
+            0.6574
+          ],
+          "mean_attempts": 1.448,
+          "mean_risk_cost": 1.781,
+          "mean_mttr_seconds_successes": 7.63
+        },
+        "single_action_scenarios": {
+          "episodes": 80,
+          "success_final": 54,
+          "success_final_rate": 0.675,
+          "success_final_wilson_95": [
+            0.5664,
+            0.7676
+          ],
+          "mean_attempts": 1.337,
+          "mean_risk_cost": 1.637,
+          "mean_mttr_seconds_successes": 7.63,
+          "success_first_attempt": 53,
+          "success_first_attempt_rate": 0.6625,
+          "success_first_attempt_wilson_95": [
+            0.5536,
+            0.7565
+          ]
+        }
+      },
+      "oracle": {
+        "all_scenarios": {
+          "episodes": 96,
+          "success_final": 96,
+          "success_final_rate": 1.0,
+          "success_final_wilson_95": [
+            0.9615,
+            1.0
+          ],
+          "mean_attempts": 1.167,
+          "mean_risk_cost": 1.917,
+          "mean_mttr_seconds_successes": 6.96
+        },
+        "single_action_scenarios": {
+          "episodes": 80,
+          "success_final": 80,
+          "success_final_rate": 1.0,
+          "success_final_wilson_95": [
+            0.9542,
+            1.0
+          ],
+          "mean_attempts": 1.0,
+          "mean_risk_cost": 1.6,
+          "mean_mttr_seconds_successes": 6.89,
+          "success_first_attempt": 80,
+          "success_first_attempt_rate": 1.0,
+          "success_first_attempt_wilson_95": [
+            0.9542,
+            1.0
+          ]
+        }
+      },
+      "runbook": {
+        "all_scenarios": {
+          "episodes": 96,
+          "success_final": 92,
+          "success_final_rate": 0.9583,
+          "success_final_wilson_95": [
+            0.8977,
+            0.9837
+          ],
+          "mean_attempts": 1.26,
+          "mean_risk_cost": 1.99,
+          "mean_mttr_seconds_successes": 7.36
+        },
+        "single_action_scenarios": {
+          "episodes": 80,
+          "success_final": 76,
+          "success_final_rate": 0.95,
+          "success_final_wilson_95": [
+            0.8784,
+            0.9804
+          ],
+          "mean_attempts": 1.113,
+          "mean_risk_cost": 1.688,
+          "mean_mttr_seconds_successes": 7.36,
+          "success_first_attempt": 71,
+          "success_first_attempt_rate": 0.8875,
+          "success_first_attempt_wilson_95": [
+            0.7998,
+            0.9397
+          ]
+        }
+      },
+      "ucb_bandit": {
+        "all_scenarios": {
+          "episodes": 96,
+          "success_final": 92,
+          "success_final_rate": 0.9583,
+          "success_final_wilson_95": [
+            0.8977,
+            0.9837
+          ],
+          "mean_attempts": 1.25,
+          "mean_risk_cost": 2.062,
+          "mean_mttr_seconds_successes": 7.61
+        },
+        "single_action_scenarios": {
+          "episodes": 80,
+          "success_final": 76,
+          "success_final_rate": 0.95,
+          "success_final_wilson_95": [
+            0.8784,
+            0.9804
+          ],
+          "mean_attempts": 1.1,
+          "mean_risk_cost": 1.775,
+          "mean_mttr_seconds_successes": 7.38,
+          "success_first_attempt": 72,
+          "success_first_attempt_rate": 0.9,
+          "success_first_attempt_wilson_95": [
+            0.8149,
+            0.9485
+          ]
+        }
+      }
+    },
+    "by_family": {
+      "clean": {
+        "ml_ranker": {
+          "episodes": 40,
+          "success_final": 40,
+          "success_final_rate": 1.0,
+          "success_final_wilson_95": [
+            0.9124,
+            1.0
+          ],
+          "mean_attempts": 1.0,
+          "mean_risk_cost": 1.6,
+          "mean_mttr_seconds_successes": 6.53,
+          "success_first_attempt": 40,
+          "success_first_attempt_rate": 1.0,
+          "success_first_attempt_wilson_95": [
+            0.9124,
+            1.0
+          ]
+        },
+        "naive_cheapest": {
+          "episodes": 40,
+          "success_final": 32,
+          "success_final_rate": 0.8,
+          "success_final_wilson_95": [
+            0.6524,
+            0.895
+          ],
+          "mean_attempts": 1.2,
+          "mean_risk_cost": 1.4,
+          "mean_mttr_seconds_successes": 7.15,
+          "success_first_attempt": 32,
+          "success_first_attempt_rate": 0.8,
+          "success_first_attempt_wilson_95": [
+            0.6524,
+            0.895
+          ]
+        },
+        "oracle": {
+          "episodes": 40,
+          "success_final": 40,
+          "success_final_rate": 1.0,
+          "success_final_wilson_95": [
+            0.9124,
+            1.0
+          ],
+          "mean_attempts": 1.0,
+          "mean_risk_cost": 1.4,
+          "mean_mttr_seconds_successes": 6.47,
+          "success_first_attempt": 40,
+          "success_first_attempt_rate": 1.0,
+          "success_first_attempt_wilson_95": [
+            0.9124,
+            1.0
+          ]
+        },
+        "runbook": {
+          "episodes": 40,
+          "success_final": 40,
+          "success_final_rate": 1.0,
+          "success_final_wilson_95": [
+            0.9124,
+            1.0
+          ],
+          "mean_attempts": 1.025,
+          "mean_risk_cost": 1.425,
+          "mean_mttr_seconds_successes": 6.65,
+          "success_first_attempt": 39,
+          "success_first_attempt_rate": 0.975,
+          "success_first_attempt_wilson_95": [
+            0.8712,
+            0.9956
+          ]
+        },
+        "ucb_bandit": {
+          "episodes": 40,
+          "success_final": 40,
+          "success_final_rate": 1.0,
+          "success_final_wilson_95": [
+            0.9124,
+            1.0
+          ],
+          "mean_attempts": 1.0,
+          "mean_risk_cost": 1.575,
+          "mean_mttr_seconds_successes": 6.62,
+          "success_first_attempt": 40,
+          "success_first_attempt_rate": 1.0,
+          "success_first_attempt_wilson_95": [
+            0.9124,
+            1.0
+          ]
+        }
+      },
+      "noisy": {
+        "ml_ranker": {
+          "episodes": 24,
+          "success_final": 21,
+          "success_final_rate": 0.875,
+          "success_final_wilson_95": [
+            0.69,
+            0.9566
+          ],
+          "mean_attempts": 1.292,
+          "mean_risk_cost": 2.0,
+          "mean_mttr_seconds_successes": 4.35,
+          "success_first_attempt": 17,
+          "success_first_attempt_rate": 0.7083,
+          "success_first_attempt_wilson_95": [
+            0.5083,
+            0.8509
+          ]
+        },
+        "naive_cheapest": {
+          "episodes": 24,
+          "success_final": 14,
+          "success_final_rate": 0.5833,
+          "success_final_wilson_95": [
+            0.3883,
+            0.7553
+          ],
+          "mean_attempts": 1.458,
+          "mean_risk_cost": 1.792,
+          "mean_mttr_seconds_successes": 3.95,
+          "success_first_attempt": 13,
+          "success_first_attempt_rate": 0.5417,
+          "success_first_attempt_wilson_95": [
+            0.3507,
+            0.7211
+          ]
+        },
+        "oracle": {
+          "episodes": 24,
+          "success_final": 24,
+          "success_final_rate": 1.0,
+          "success_final_wilson_95": [
+            0.862,
+            1.0
+          ],
+          "mean_attempts": 1.0,
+          "mean_risk_cost": 1.667,
+          "mean_mttr_seconds_successes": 3.71,
+          "success_first_attempt": 24,
+          "success_first_attempt_rate": 1.0,
+          "success_first_attempt_wilson_95": [
+            0.862,
+            1.0
+          ]
+        },
+        "runbook": {
+          "episodes": 24,
+          "success_final": 20,
+          "success_final_rate": 0.8333,
+          "success_final_wilson_95": [
+            0.6415,
+            0.9332
+          ],
+          "mean_attempts": 1.333,
+          "mean_risk_cost": 1.917,
+          "mean_mttr_seconds_successes": 4.38,
+          "success_first_attempt": 16,
+          "success_first_attempt_rate": 0.6667,
+          "success_first_attempt_wilson_95": [
+            0.4671,
+            0.8203
+          ]
+        },
+        "ucb_bandit": {
+          "episodes": 24,
+          "success_final": 21,
+          "success_final_rate": 0.875,
+          "success_final_wilson_95": [
+            0.69,
+            0.9566
+          ],
+          "mean_attempts": 1.292,
+          "mean_risk_cost": 1.958,
+          "mean_mttr_seconds_successes": 4.68,
+          "success_first_attempt": 17,
+          "success_first_attempt_rate": 0.7083,
+          "success_first_attempt_wilson_95": [
+            0.5083,
+            0.8509
+          ]
+        }
+      },
+      "novel_fix": {
+        "ml_ranker": {
+          "episodes": 8,
+          "success_final": 0,
+          "success_final_rate": 0.0,
+          "success_final_wilson_95": [
+            0.0,
+            0.3244
+          ],
+          "mean_attempts": 2.0,
+          "mean_risk_cost": 2.0,
+          "mean_mttr_seconds_successes": null,
+          "success_first_attempt": 0,
+          "success_first_attempt_rate": 0.0,
+          "success_first_attempt_wilson_95": [
+            0.0,
+            0.3244
+          ]
+        },
+        "naive_cheapest": {
+          "episodes": 8,
+          "success_final": 0,
+          "success_final_rate": 0.0,
+          "success_final_wilson_95": [
+            0.0,
+            0.3244
+          ],
+          "mean_attempts": 2.0,
+          "mean_risk_cost": 2.0,
+          "mean_mttr_seconds_successes": null,
+          "success_first_attempt": 0,
+          "success_first_attempt_rate": 0.0,
+          "success_first_attempt_wilson_95": [
+            0.0,
+            0.3244
+          ]
+        },
+        "oracle": {
+          "episodes": 8,
+          "success_final": 8,
+          "success_final_rate": 1.0,
+          "success_final_wilson_95": [
+            0.6756,
+            1.0
+          ],
+          "mean_attempts": 1.0,
+          "mean_risk_cost": 2.0,
+          "mean_mttr_seconds_successes": 9.73,
+          "success_first_attempt": 8,
+          "success_first_attempt_rate": 1.0,
+          "success_first_attempt_wilson_95": [
+            0.6756,
+            1.0
+          ]
+        },
+        "runbook": {
+          "episodes": 8,
+          "success_final": 8,
+          "success_final_rate": 1.0,
+          "success_final_wilson_95": [
+            0.6756,
+            1.0
+          ],
+          "mean_attempts": 1.0,
+          "mean_risk_cost": 2.0,
+          "mean_mttr_seconds_successes": 9.83,
+          "success_first_attempt": 8,
+          "success_first_attempt_rate": 1.0,
+          "success_first_attempt_wilson_95": [
+            0.6756,
+            1.0
+          ]
+        },
+        "ucb_bandit": {
+          "episodes": 8,
+          "success_final": 7,
+          "success_final_rate": 0.875,
+          "success_final_wilson_95": [
+            0.5291,
+            0.9776
+          ],
+          "mean_attempts": 1.125,
+          "mean_risk_cost": 2.0,
+          "mean_mttr_seconds_successes": 9.81,
+          "success_first_attempt": 7,
+          "success_first_attempt_rate": 0.875,
+          "success_first_attempt_wilson_95": [
+            0.5291,
+            0.9776
+          ]
+        }
+      },
+      "single_fix_compound": {
+        "ml_ranker": {
+          "episodes": 8,
+          "success_final": 8,
+          "success_final_rate": 1.0,
+          "success_final_wilson_95": [
+            0.6756,
+            1.0
+          ],
+          "mean_attempts": 1.0,
+          "mean_risk_cost": 2.0,
+          "mean_mttr_seconds_successes": 15.9,
+          "success_first_attempt": 8,
+          "success_first_attempt_rate": 1.0,
+          "success_first_attempt_wilson_95": [
+            0.6756,
+            1.0
+          ]
+        },
+        "naive_cheapest": {
+          "episodes": 8,
+          "success_final": 8,
+          "success_final_rate": 1.0,
+          "success_final_wilson_95": [
+            0.6756,
+            1.0
+          ],
+          "mean_attempts": 1.0,
+          "mean_risk_cost": 2.0,
+          "mean_mttr_seconds_successes": 15.98,
+          "success_first_attempt": 8,
+          "success_first_attempt_rate": 1.0,
+          "success_first_attempt_wilson_95": [
+            0.6756,
+            1.0
+          ]
+        },
+        "oracle": {
+          "episodes": 8,
+          "success_final": 8,
+          "success_final_rate": 1.0,
+          "success_final_wilson_95": [
+            0.6756,
+            1.0
+          ],
+          "mean_attempts": 1.0,
+          "mean_risk_cost": 2.0,
+          "mean_mttr_seconds_successes": 15.69,
+          "success_first_attempt": 8,
+          "success_first_attempt_rate": 1.0,
+          "success_first_attempt_wilson_95": [
+            0.6756,
+            1.0
+          ]
+        },
+        "runbook": {
+          "episodes": 8,
+          "success_final": 8,
+          "success_final_rate": 1.0,
+          "success_final_wilson_95": [
+            0.6756,
+            1.0
+          ],
+          "mean_attempts": 1.0,
+          "mean_risk_cost": 2.0,
+          "mean_mttr_seconds_successes": 15.92,
+          "success_first_attempt": 8,
+          "success_first_attempt_rate": 1.0,
+          "success_first_attempt_wilson_95": [
+            0.6756,
+            1.0
+          ]
+        },
+        "ucb_bandit": {
+          "episodes": 8,
+          "success_final": 8,
+          "success_final_rate": 1.0,
+          "success_final_wilson_95": [
+            0.6756,
+            1.0
+          ],
+          "mean_attempts": 1.0,
+          "mean_risk_cost": 2.0,
+          "mean_mttr_seconds_successes": 16.13,
+          "success_first_attempt": 8,
+          "success_first_attempt_rate": 1.0,
+          "success_first_attempt_wilson_95": [
+            0.6756,
+            1.0
+          ]
+        }
+      },
+      "two_action": {
+        "ml_ranker": {
+          "episodes": 16,
+          "success_final": 16,
+          "success_final_rate": 1.0,
+          "success_final_wilson_95": [
+            0.8064,
+            1.0
+          ],
+          "mean_attempts": 2.0,
+          "mean_risk_cost": 3.5,
+          "mean_mttr_seconds_successes": 7.34
+        },
+        "naive_cheapest": {
+          "episodes": 16,
+          "success_final": 0,
+          "success_final_rate": 0.0,
+          "success_final_wilson_95": [
+            0.0,
+            0.1936
+          ],
+          "mean_attempts": 2.0,
+          "mean_risk_cost": 2.5,
+          "mean_mttr_seconds_successes": null
+        },
+        "oracle": {
+          "episodes": 16,
+          "success_final": 16,
+          "success_final_rate": 1.0,
+          "success_final_wilson_95": [
+            0.8064,
+            1.0
+          ],
+          "mean_attempts": 2.0,
+          "mean_risk_cost": 3.5,
+          "mean_mttr_seconds_successes": 7.29
+        },
+        "runbook": {
+          "episodes": 16,
+          "success_final": 16,
+          "success_final_rate": 1.0,
+          "success_final_wilson_95": [
+            0.8064,
+            1.0
+          ],
+          "mean_attempts": 2.0,
+          "mean_risk_cost": 3.5,
+          "mean_mttr_seconds_successes": 7.36
+        },
+        "ucb_bandit": {
+          "episodes": 16,
+          "success_final": 16,
+          "success_final_rate": 1.0,
+          "success_final_wilson_95": [
+            0.8064,
+            1.0
+          ],
+          "mean_attempts": 2.0,
+          "mean_risk_cost": 3.5,
+          "mean_mttr_seconds_successes": 8.71
+        }
+      }
+    },
+    "by_scenario": {
+      "api_error_spike": {
+        "ml_ranker": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        },
+        "naive_cheapest": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        },
+        "oracle": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        },
+        "runbook": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        },
+        "ucb_bandit": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        }
+      },
+      "api_latency": {
+        "ml_ranker": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        },
+        "naive_cheapest": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        },
+        "oracle": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        },
+        "runbook": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        },
+        "ucb_bandit": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        }
+      },
+      "api_worker_hang": {
+        "ml_ranker": {
+          "episodes": 8,
+          "success_first_attempt": 0,
+          "success_final": 0
+        },
+        "naive_cheapest": {
+          "episodes": 8,
+          "success_first_attempt": 0,
+          "success_final": 0
+        },
+        "oracle": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        },
+        "runbook": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        },
+        "ucb_bandit": {
+          "episodes": 8,
+          "success_first_attempt": 7,
+          "success_final": 7
+        }
+      },
+      "cache_unavailable": {
+        "ml_ranker": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        },
+        "naive_cheapest": {
+          "episodes": 8,
+          "success_first_attempt": 0,
+          "success_final": 0
+        },
+        "oracle": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        },
+        "runbook": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        },
+        "ucb_bandit": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        }
+      },
+      "compound_cache_and_api_500": {
+        "ml_ranker": {
+          "episodes": 8,
+          "success_first_attempt": 0,
+          "success_final": 8
+        },
+        "naive_cheapest": {
+          "episodes": 8,
+          "success_first_attempt": 0,
+          "success_final": 0
+        },
+        "oracle": {
+          "episodes": 8,
+          "success_first_attempt": 0,
+          "success_final": 8
+        },
+        "runbook": {
+          "episodes": 8,
+          "success_first_attempt": 0,
+          "success_final": 8
+        },
+        "ucb_bandit": {
+          "episodes": 8,
+          "success_first_attempt": 0,
+          "success_final": 8
+        }
+      },
+      "compound_db_and_cache": {
+        "ml_ranker": {
+          "episodes": 8,
+          "success_first_attempt": 0,
+          "success_final": 8
+        },
+        "naive_cheapest": {
+          "episodes": 8,
+          "success_first_attempt": 0,
+          "success_final": 0
+        },
+        "oracle": {
+          "episodes": 8,
+          "success_first_attempt": 0,
+          "success_final": 8
+        },
+        "runbook": {
+          "episodes": 8,
+          "success_first_attempt": 0,
+          "success_final": 8
+        },
+        "ucb_bandit": {
+          "episodes": 8,
+          "success_first_attempt": 0,
+          "success_final": 8
+        }
+      },
+      "compound_db_latency": {
+        "ml_ranker": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        },
+        "naive_cheapest": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        },
+        "oracle": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        },
+        "runbook": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        },
+        "ucb_bandit": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        }
+      },
+      "database_unavailable": {
+        "ml_ranker": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        },
+        "naive_cheapest": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        },
+        "oracle": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        },
+        "runbook": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        },
+        "ucb_bandit": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        }
+      },
+      "noisy_api_error_spike": {
+        "ml_ranker": {
+          "episodes": 8,
+          "success_first_attempt": 7,
+          "success_final": 7
+        },
+        "naive_cheapest": {
+          "episodes": 8,
+          "success_first_attempt": 7,
+          "success_final": 7
+        },
+        "oracle": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        },
+        "runbook": {
+          "episodes": 8,
+          "success_first_attempt": 7,
+          "success_final": 7
+        },
+        "ucb_bandit": {
+          "episodes": 8,
+          "success_first_attempt": 7,
+          "success_final": 7
+        }
+      },
+      "noisy_cache_unavailable": {
+        "ml_ranker": {
+          "episodes": 8,
+          "success_first_attempt": 4,
+          "success_final": 7
+        },
+        "naive_cheapest": {
+          "episodes": 8,
+          "success_first_attempt": 0,
+          "success_final": 0
+        },
+        "oracle": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        },
+        "runbook": {
+          "episodes": 8,
+          "success_first_attempt": 3,
+          "success_final": 6
+        },
+        "ucb_bandit": {
+          "episodes": 8,
+          "success_first_attempt": 4,
+          "success_final": 7
+        }
+      },
+      "noisy_database_unavailable": {
+        "ml_ranker": {
+          "episodes": 8,
+          "success_first_attempt": 6,
+          "success_final": 7
+        },
+        "naive_cheapest": {
+          "episodes": 8,
+          "success_first_attempt": 6,
+          "success_final": 7
+        },
+        "oracle": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        },
+        "runbook": {
+          "episodes": 8,
+          "success_first_attempt": 6,
+          "success_final": 7
+        },
+        "ucb_bandit": {
+          "episodes": 8,
+          "success_first_attempt": 6,
+          "success_final": 7
+        }
+      },
+      "partial_cache_degradation": {
+        "ml_ranker": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        },
+        "naive_cheapest": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        },
+        "oracle": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        },
+        "runbook": {
+          "episodes": 8,
+          "success_first_attempt": 7,
+          "success_final": 8
+        },
+        "ucb_bandit": {
+          "episodes": 8,
+          "success_first_attempt": 8,
+          "success_final": 8
+        }
+      }
+    },
+    "diagnosis_component_accuracy": {},
+    "paired_vs_reference": {
+      "ml_ranker_vs_runbook_final": {
+        "paired_incidents": 96,
+        "reference_only": 8,
+        "challenger_only": 1,
+        "diff_challenger_minus_reference": -0.0729,
+        "diff_95_ci_newcombe_paired": [
+          -0.1452,
+          -0.0127
+        ],
+        "mcnemar_p_raw": 0.039062,
+        "mcnemar_p_holm": 0.19531
+      },
+      "ml_ranker_vs_runbook_first_attempt": {
+        "paired_incidents": 80,
+        "reference_only": 8,
+        "challenger_only": 2,
+        "diff_challenger_minus_reference": -0.075,
+        "diff_95_ci_newcombe_paired": [
+          -0.1585,
+          0.0025
+        ],
+        "mcnemar_p_raw": 0.109375,
+        "mcnemar_p_holm": 0.4375
+      },
+      "naive_cheapest_vs_runbook_final": {
+        "paired_incidents": 96,
+        "reference_only": 38,
+        "challenger_only": 0,
+        "diff_challenger_minus_reference": -0.3958,
+        "diff_95_ci_newcombe_paired": [
+          -0.4927,
+          -0.296
+        ],
+        "mcnemar_p_raw": 0.0,
+        "mcnemar_p_holm": 0.0
+      },
+      "naive_cheapest_vs_runbook_first_attempt": {
+        "paired_incidents": 80,
+        "reference_only": 19,
+        "challenger_only": 1,
+        "diff_challenger_minus_reference": -0.225,
+        "diff_95_ci_newcombe_paired": [
+          -0.3243,
+          -0.1266
+        ],
+        "mcnemar_p_raw": 4e-05,
+        "mcnemar_p_holm": 0.00028
+      },
+      "oracle_vs_runbook_final": {
+        "paired_incidents": 96,
+        "reference_only": 0,
+        "challenger_only": 4,
+        "diff_challenger_minus_reference": 0.0417,
+        "diff_95_ci_newcombe_paired": [
+          -0.0044,
+          0.1023
+        ],
+        "mcnemar_p_raw": 0.125,
+        "mcnemar_p_holm": 0.4375
+      },
+      "oracle_vs_runbook_first_attempt": {
+        "paired_incidents": 80,
+        "reference_only": 0,
+        "challenger_only": 9,
+        "diff_challenger_minus_reference": 0.1125,
+        "diff_95_ci_newcombe_paired": [
+          0.0431,
+          0.2002
+        ],
+        "mcnemar_p_raw": 0.003906,
+        "mcnemar_p_holm": 0.023436
+      },
+      "ucb_bandit_vs_runbook_final": {
+        "paired_incidents": 96,
+        "reference_only": 1,
+        "challenger_only": 1,
+        "diff_challenger_minus_reference": 0.0,
+        "diff_95_ci_newcombe_paired": [
+          -0.0452,
+          0.0452
+        ],
+        "mcnemar_p_raw": 1.0,
+        "mcnemar_p_holm": 1.0
+      },
+      "ucb_bandit_vs_runbook_first_attempt": {
+        "paired_incidents": 80,
+        "reference_only": 1,
+        "challenger_only": 2,
+        "diff_challenger_minus_reference": 0.0125,
+        "diff_95_ci_newcombe_paired": [
+          -0.0406,
+          0.0691
+        ],
+        "mcnemar_p_raw": 1.0,
+        "mcnemar_p_holm": 1.0
+      }
+    }
+  },
+  "drift": {
+    "pre_drift_reps": 8,
+    "post_drift_reps": 16,
+    "policies": {
+      "ml_ranker": {
+        "pre_drift": {
+          "episodes": 8,
+          "success_final": 8,
+          "success_final_rate": 1.0,
+          "success_final_wilson_95": [
+            0.6756,
+            1.0
+          ],
+          "mean_attempts": 1.0,
+          "mean_risk_cost": 2.0,
+          "mean_mttr_seconds_successes": 3.71,
+          "success_first_attempt": 8,
+          "success_first_attempt_rate": 1.0,
+          "success_first_attempt_wilson_95": [
+            0.6756,
+            1.0
+          ]
+        },
+        "post_drift": {
+          "episodes": 16,
+          "success_final": 0,
+          "success_final_rate": 0.0,
+          "success_final_wilson_95": [
+            0.0,
+            0.1936
+          ],
+          "mean_attempts": 2.0,
+          "mean_risk_cost": 4.0,
+          "mean_mttr_seconds_successes": null,
+          "success_first_attempt": 0,
+          "success_first_attempt_rate": 0.0,
+          "success_first_attempt_wilson_95": [
+            0.0,
+            0.1936
+          ]
+        },
+        "post_drift_reps_until_first_first_attempt_success": null,
+        "post_drift_first_attempt_successes_in_last_10": 0,
+        "post_drift_first_attempt_sequence": "0000000000000000"
+      },
+      "ml_ranker_retrained": {
+        "pre_drift": {
+          "episodes": 8,
+          "success_final": 8,
+          "success_final_rate": 1.0,
+          "success_final_wilson_95": [
+            0.6756,
+            1.0
+          ],
+          "mean_attempts": 1.0,
+          "mean_risk_cost": 2.0,
+          "mean_mttr_seconds_successes": 3.72,
+          "success_first_attempt": 8,
+          "success_first_attempt_rate": 1.0,
+          "success_first_attempt_wilson_95": [
+            0.6756,
+            1.0
+          ]
+        },
+        "post_drift": {
+          "episodes": 16,
+          "success_final": 0,
+          "success_final_rate": 0.0,
+          "success_final_wilson_95": [
+            0.0,
+            0.1936
+          ],
+          "mean_attempts": 2.0,
+          "mean_risk_cost": 4.0,
+          "mean_mttr_seconds_successes": null,
+          "success_first_attempt": 0,
+          "success_first_attempt_rate": 0.0,
+          "success_first_attempt_wilson_95": [
+            0.0,
+            0.1936
+          ]
+        },
+        "post_drift_reps_until_first_first_attempt_success": null,
+        "post_drift_first_attempt_successes_in_last_10": 0,
+        "post_drift_first_attempt_sequence": "0000000000000000"
+      },
+      "naive_cheapest": {
+        "pre_drift": {
+          "episodes": 8,
+          "success_final": 0,
+          "success_final_rate": 0.0,
+          "success_final_wilson_95": [
+            0.0,
+            0.3244
+          ],
+          "mean_attempts": 2.0,
+          "mean_risk_cost": 2.0,
+          "mean_mttr_seconds_successes": null,
+          "success_first_attempt": 0,
+          "success_first_attempt_rate": 0.0,
+          "success_first_attempt_wilson_95": [
+            0.0,
+            0.3244
+          ]
+        },
+        "post_drift": {
+          "episodes": 16,
+          "success_final": 0,
+          "success_final_rate": 0.0,
+          "success_final_wilson_95": [
+            0.0,
+            0.1936
+          ],
+          "mean_attempts": 2.0,
+          "mean_risk_cost": 2.0,
+          "mean_mttr_seconds_successes": null,
+          "success_first_attempt": 0,
+          "success_first_attempt_rate": 0.0,
+          "success_first_attempt_wilson_95": [
+            0.0,
+            0.1936
+          ]
+        },
+        "post_drift_reps_until_first_first_attempt_success": null,
+        "post_drift_first_attempt_successes_in_last_10": 0,
+        "post_drift_first_attempt_sequence": "0000000000000000"
+      },
+      "oracle": {
+        "pre_drift": {
+          "episodes": 8,
+          "success_final": 8,
+          "success_final_rate": 1.0,
+          "success_final_wilson_95": [
+            0.6756,
+            1.0
+          ],
+          "mean_attempts": 1.0,
+          "mean_risk_cost": 2.0,
+          "mean_mttr_seconds_successes": 3.7,
+          "success_first_attempt": 8,
+          "success_first_attempt_rate": 1.0,
+          "success_first_attempt_wilson_95": [
+            0.6756,
+            1.0
+          ]
+        },
+        "post_drift": {
+          "episodes": 16,
+          "success_final": 16,
+          "success_final_rate": 1.0,
+          "success_final_wilson_95": [
+            0.8064,
+            1.0
+          ],
+          "mean_attempts": 1.0,
+          "mean_risk_cost": 2.0,
+          "mean_mttr_seconds_successes": 5.29,
+          "success_first_attempt": 16,
+          "success_first_attempt_rate": 1.0,
+          "success_first_attempt_wilson_95": [
+            0.8064,
+            1.0
+          ]
+        },
+        "post_drift_reps_until_first_first_attempt_success": 1,
+        "post_drift_first_attempt_successes_in_last_10": 10,
+        "post_drift_first_attempt_sequence": "1111111111111111"
+      },
+      "runbook": {
+        "pre_drift": {
+          "episodes": 8,
+          "success_final": 8,
+          "success_final_rate": 1.0,
+          "success_final_wilson_95": [
+            0.6756,
+            1.0
+          ],
+          "mean_attempts": 1.0,
+          "mean_risk_cost": 2.0,
+          "mean_mttr_seconds_successes": 3.72,
+          "success_first_attempt": 8,
+          "success_first_attempt_rate": 1.0,
+          "success_first_attempt_wilson_95": [
+            0.6756,
+            1.0
+          ]
+        },
+        "post_drift": {
+          "episodes": 16,
+          "success_final": 0,
+          "success_final_rate": 0.0,
+          "success_final_wilson_95": [
+            0.0,
+            0.1936
+          ],
+          "mean_attempts": 2.0,
+          "mean_risk_cost": 4.0,
+          "mean_mttr_seconds_successes": null,
+          "success_first_attempt": 0,
+          "success_first_attempt_rate": 0.0,
+          "success_first_attempt_wilson_95": [
+            0.0,
+            0.1936
+          ]
+        },
+        "post_drift_reps_until_first_first_attempt_success": null,
+        "post_drift_first_attempt_successes_in_last_10": 0,
+        "post_drift_first_attempt_sequence": "0000000000000000"
+      },
+      "runbook_escalating": {
+        "pre_drift": {
+          "episodes": 8,
+          "success_final": 8,
+          "success_final_rate": 1.0,
+          "success_final_wilson_95": [
+            0.6756,
+            1.0
+          ],
+          "mean_attempts": 1.0,
+          "mean_risk_cost": 2.0,
+          "mean_mttr_seconds_successes": 3.72,
+          "success_first_attempt": 8,
+          "success_first_attempt_rate": 1.0,
+          "success_first_attempt_wilson_95": [
+            0.6756,
+            1.0
+          ]
+        },
+        "post_drift": {
+          "episodes": 16,
+          "success_final": 11,
+          "success_final_rate": 0.6875,
+          "success_final_wilson_95": [
+            0.444,
+            0.8584
+          ],
+          "mean_attempts": 1.312,
+          "mean_risk_cost": 2.625,
+          "mean_mttr_seconds_successes": 5.31,
+          "success_first_attempt": 11,
+          "success_first_attempt_rate": 0.6875,
+          "success_first_attempt_wilson_95": [
+            0.444,
+            0.8584
+          ]
+        },
+        "post_drift_reps_until_first_first_attempt_success": 6,
+        "post_drift_first_attempt_successes_in_last_10": 10,
+        "post_drift_first_attempt_sequence": "0000011111111111"
+      },
+      "ucb_bandit": {
+        "pre_drift": {
+          "episodes": 8,
+          "success_final": 8,
+          "success_final_rate": 1.0,
+          "success_final_wilson_95": [
+            0.6756,
+            1.0
+          ],
+          "mean_attempts": 1.0,
+          "mean_risk_cost": 2.0,
+          "mean_mttr_seconds_successes": 3.72,
+          "success_first_attempt": 8,
+          "success_first_attempt_rate": 1.0,
+          "success_first_attempt_wilson_95": [
+            0.6756,
+            1.0
+          ]
+        },
+        "post_drift": {
+          "episodes": 16,
+          "success_final": 15,
+          "success_final_rate": 0.9375,
+          "success_final_wilson_95": [
+            0.7167,
+            0.9889
+          ],
+          "mean_attempts": 1.062,
+          "mean_risk_cost": 2.125,
+          "mean_mttr_seconds_successes": 5.32,
+          "success_first_attempt": 15,
+          "success_first_attempt_rate": 0.9375,
+          "success_first_attempt_wilson_95": [
+            0.7167,
+            0.9889
+          ]
+        },
+        "post_drift_reps_until_first_first_attempt_success": 2,
+        "post_drift_first_attempt_successes_in_last_10": 10,
+        "post_drift_first_attempt_sequence": "0111111111111111"
+      },
+      "ucb_bandit_discounted": {
+        "pre_drift": {
+          "episodes": 8,
+          "success_final": 8,
+          "success_final_rate": 1.0,
+          "success_final_wilson_95": [
+            0.6756,
+            1.0
+          ],
+          "mean_attempts": 1.0,
+          "mean_risk_cost": 2.0,
+          "mean_mttr_seconds_successes": 3.68,
+          "success_first_attempt": 8,
+          "success_first_attempt_rate": 1.0,
+          "success_first_attempt_wilson_95": [
+            0.6756,
+            1.0
+          ]
+        },
+        "post_drift": {
+          "episodes": 16,
+          "success_final": 15,
+          "success_final_rate": 0.9375,
+          "success_final_wilson_95": [
+            0.7167,
+            0.9889
+          ],
+          "mean_attempts": 1.125,
+          "mean_risk_cost": 2.25,
+          "mean_mttr_seconds_successes": 5.55,
+          "success_first_attempt": 14,
+          "success_first_attempt_rate": 0.875,
+          "success_first_attempt_wilson_95": [
+            0.6398,
+            0.965
+          ]
+        },
+        "post_drift_reps_until_first_first_attempt_success": 2,
+        "post_drift_first_attempt_successes_in_last_10": 9,
+        "post_drift_first_attempt_sequence": "0111111111111011"
+      }
+    },
+    "paired_vs_reference_post_drift": {
+      "post_drift_ml_ranker_vs_runbook_first_attempt": {
+        "paired_incidents": 16,
+        "reference_only": 0,
+        "challenger_only": 0,
+        "diff_challenger_minus_reference": 0.0,
+        "diff_95_ci_newcombe_paired": [
+          -0.1936,
+          0.1936
+        ],
+        "mcnemar_p_raw": 1.0,
+        "mcnemar_p_holm": 1.0
+      },
+      "post_drift_ml_ranker_vs_runbook_final": {
+        "paired_incidents": 16,
+        "reference_only": 0,
+        "challenger_only": 0,
+        "diff_challenger_minus_reference": 0.0,
+        "diff_95_ci_newcombe_paired": [
+          -0.1936,
+          0.1936
+        ],
+        "mcnemar_p_raw": 1.0,
+        "mcnemar_p_holm": 1.0
+      },
+      "post_drift_ml_ranker_retrained_vs_runbook_first_attempt": {
+        "paired_incidents": 16,
+        "reference_only": 0,
+        "challenger_only": 0,
+        "diff_challenger_minus_reference": 0.0,
+        "diff_95_ci_newcombe_paired": [
+          -0.1936,
+          0.1936
+        ],
+        "mcnemar_p_raw": 1.0,
+        "mcnemar_p_holm": 1.0
+      },
+      "post_drift_ml_ranker_retrained_vs_runbook_final": {
+        "paired_incidents": 16,
+        "reference_only": 0,
+        "challenger_only": 0,
+        "diff_challenger_minus_reference": 0.0,
+        "diff_95_ci_newcombe_paired": [
+          -0.1936,
+          0.1936
+        ],
+        "mcnemar_p_raw": 1.0,
+        "mcnemar_p_holm": 1.0
+      },
+      "post_drift_naive_cheapest_vs_runbook_first_attempt": {
+        "paired_incidents": 16,
+        "reference_only": 0,
+        "challenger_only": 0,
+        "diff_challenger_minus_reference": 0.0,
+        "diff_95_ci_newcombe_paired": [
+          -0.1936,
+          0.1936
+        ],
+        "mcnemar_p_raw": 1.0,
+        "mcnemar_p_holm": 1.0
+      },
+      "post_drift_naive_cheapest_vs_runbook_final": {
+        "paired_incidents": 16,
+        "reference_only": 0,
+        "challenger_only": 0,
+        "diff_challenger_minus_reference": 0.0,
+        "diff_95_ci_newcombe_paired": [
+          -0.1936,
+          0.1936
+        ],
+        "mcnemar_p_raw": 1.0,
+        "mcnemar_p_holm": 1.0
+      },
+      "post_drift_oracle_vs_runbook_first_attempt": {
+        "paired_incidents": 16,
+        "reference_only": 0,
+        "challenger_only": 16,
+        "diff_challenger_minus_reference": 1.0,
+        "diff_95_ci_newcombe_paired": [
+          0.7262,
+          1.0
+        ],
+        "mcnemar_p_raw": 3.1e-05,
+        "mcnemar_p_holm": 0.000434
+      },
+      "post_drift_oracle_vs_runbook_final": {
+        "paired_incidents": 16,
+        "reference_only": 0,
+        "challenger_only": 16,
+        "diff_challenger_minus_reference": 1.0,
+        "diff_95_ci_newcombe_paired": [
+          0.7262,
+          1.0
+        ],
+        "mcnemar_p_raw": 3.1e-05,
+        "mcnemar_p_holm": 0.000434
+      },
+      "post_drift_runbook_escalating_vs_runbook_first_attempt": {
+        "paired_incidents": 16,
+        "reference_only": 0,
+        "challenger_only": 11,
+        "diff_challenger_minus_reference": 0.6875,
+        "diff_95_ci_newcombe_paired": [
+          0.3764,
+          0.8584
+        ],
+        "mcnemar_p_raw": 0.000977,
+        "mcnemar_p_holm": 0.007816
+      },
+      "post_drift_runbook_escalating_vs_runbook_final": {
+        "paired_incidents": 16,
+        "reference_only": 0,
+        "challenger_only": 11,
+        "diff_challenger_minus_reference": 0.6875,
+        "diff_95_ci_newcombe_paired": [
+          0.3764,
+          0.8584
+        ],
+        "mcnemar_p_raw": 0.000977,
+        "mcnemar_p_holm": 0.007816
+      },
+      "post_drift_ucb_bandit_vs_runbook_first_attempt": {
+        "paired_incidents": 16,
+        "reference_only": 0,
+        "challenger_only": 15,
+        "diff_challenger_minus_reference": 0.9375,
+        "diff_95_ci_newcombe_paired": [
+          0.6438,
+          0.9889
+        ],
+        "mcnemar_p_raw": 6.1e-05,
+        "mcnemar_p_holm": 0.000732
+      },
+      "post_drift_ucb_bandit_vs_runbook_final": {
+        "paired_incidents": 16,
+        "reference_only": 0,
+        "challenger_only": 15,
+        "diff_challenger_minus_reference": 0.9375,
+        "diff_95_ci_newcombe_paired": [
+          0.6438,
+          0.9889
+        ],
+        "mcnemar_p_raw": 6.1e-05,
+        "mcnemar_p_holm": 0.000732
+      },
+      "post_drift_ucb_bandit_discounted_vs_runbook_first_attempt": {
+        "paired_incidents": 16,
+        "reference_only": 0,
+        "challenger_only": 14,
+        "diff_challenger_minus_reference": 0.875,
+        "diff_95_ci_newcombe_paired": [
+          0.5704,
+          0.965
+        ],
+        "mcnemar_p_raw": 0.000122,
+        "mcnemar_p_holm": 0.001098
+      },
+      "post_drift_ucb_bandit_discounted_vs_runbook_final": {
+        "paired_incidents": 16,
+        "reference_only": 0,
+        "challenger_only": 15,
+        "diff_challenger_minus_reference": 0.9375,
+        "diff_95_ci_newcombe_paired": [
+          0.6438,
+          0.9889
+        ],
+        "mcnemar_p_raw": 6.1e-05,
+        "mcnemar_p_holm": 0.000732
+      }
+    },
+    "reference_for_drift_tests": "runbook"
+  }
+}

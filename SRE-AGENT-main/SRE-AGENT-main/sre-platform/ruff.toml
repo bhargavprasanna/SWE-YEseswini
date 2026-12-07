@@ -1,0 +1,9 @@
+# Lint gate used by CI: syntax errors and pyflakes (unused imports/variables, undefined names, redefinitions).
+line-length = 140
+target-version = "py312"
+
+[lint]
+select = ["E9", "F"]
+
+[lint.per-file-ignores]
+"**/__init__.py" = ["F401"]   # package re-exports

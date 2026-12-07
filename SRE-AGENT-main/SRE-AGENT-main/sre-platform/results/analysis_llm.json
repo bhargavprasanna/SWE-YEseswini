@@ -1,0 +1,578 @@
+﻿{
+  "csv_path": "results\\benchmark_llm.csv",
+  "reference_policy": "naive_cheapest",
+  "policy_summary": {
+    "llm_selector": {
+      "runs": 24,
+      "successes": 24,
+      "success_rate": 1.0,
+      "wilson_95_ci": [
+        0.862,
+        1.0
+      ],
+      "mean_mttr_seconds": 17.472,
+      "per_scenario": {
+        "api_error_spike": {
+          "runs": 4,
+          "successes": 4
+        },
+        "api_latency": {
+          "runs": 4,
+          "successes": 4
+        },
+        "cache_unavailable": {
+          "runs": 4,
+          "successes": 4
+        },
+        "compound_db_latency": {
+          "runs": 4,
+          "successes": 4
+        },
+        "database_unavailable": {
+          "runs": 4,
+          "successes": 4
+        },
+        "partial_cache_degradation": {
+          "runs": 4,
+          "successes": 4
+        }
+      }
+    },
+    "ml_ranker": {
+      "runs": 24,
+      "successes": 24,
+      "success_rate": 1.0,
+      "wilson_95_ci": [
+        0.862,
+        1.0
+      ],
+      "mean_mttr_seconds": 8.085,
+      "per_scenario": {
+        "api_error_spike": {
+          "runs": 4,
+          "successes": 4
+        },
+        "api_latency": {
+          "runs": 4,
+          "successes": 4
+        },
+        "cache_unavailable": {
+          "runs": 4,
+          "successes": 4
+        },
+        "compound_db_latency": {
+          "runs": 4,
+          "successes": 4
+        },
+        "database_unavailable": {
+          "runs": 4,
+          "successes": 4
+        },
+        "partial_cache_degradation": {
+          "runs": 4,
+          "successes": 4
+        }
+      }
+    },
+    "naive_cheapest": {
+      "runs": 24,
+      "successes": 20,
+      "success_rate": 0.8333,
+      "wilson_95_ci": [
+        0.6415,
+        0.9332
+      ],
+      "mean_mttr_seconds": 8.928,
+      "per_scenario": {
+        "api_error_spike": {
+          "runs": 4,
+          "successes": 4
+        },
+        "api_latency": {
+          "runs": 4,
+          "successes": 4
+        },
+        "cache_unavailable": {
+          "runs": 4,
+          "successes": 0
+        },
+        "compound_db_latency": {
+          "runs": 4,
+          "successes": 4
+        },
+        "database_unavailable": {
+          "runs": 4,
+          "successes": 4
+        },
+        "partial_cache_degradation": {
+          "runs": 4,
+          "successes": 4
+        }
+      }
+    },
+    "oracle": {
+      "runs": 24,
+      "successes": 24,
+      "success_rate": 1.0,
+      "wilson_95_ci": [
+        0.862,
+        1.0
+      ],
+      "mean_mttr_seconds": 8.219,
+      "per_scenario": {
+        "api_error_spike": {
+          "runs": 4,
+          "successes": 4
+        },
+        "api_latency": {
+          "runs": 4,
+          "successes": 4
+        },
+        "cache_unavailable": {
+          "runs": 4,
+          "successes": 4
+        },
+        "compound_db_latency": {
+          "runs": 4,
+          "successes": 4
+        },
+        "database_unavailable": {
+          "runs": 4,
+          "successes": 4
+        },
+        "partial_cache_degradation": {
+          "runs": 4,
+          "successes": 4
+        }
+      }
+    },
+    "random_safe": {
+      "runs": 24,
+      "successes": 10,
+      "success_rate": 0.4167,
+      "wilson_95_ci": [
+        0.2447,
+        0.6117
+      ],
+      "mean_mttr_seconds": 6.485,
+      "per_scenario": {
+        "api_error_spike": {
+          "runs": 4,
+          "successes": 3
+        },
+        "api_latency": {
+          "runs": 4,
+          "successes": 1
+        },
+        "cache_unavailable": {
+          "runs": 4,
+          "successes": 1
+        },
+        "compound_db_latency": {
+          "runs": 4,
+          "successes": 1
+        },
+        "database_unavailable": {
+          "runs": 4,
+          "successes": 2
+        },
+        "partial_cache_degradation": {
+          "runs": 4,
+          "successes": 2
+        }
+      }
+    },
+    "runbook": {
+      "runs": 24,
+      "successes": 24,
+      "success_rate": 1.0,
+      "wilson_95_ci": [
+        0.862,
+        1.0
+      ],
+      "mean_mttr_seconds": 8.02,
+      "per_scenario": {
+        "api_error_spike": {
+          "runs": 4,
+          "successes": 4
+        },
+        "api_latency": {
+          "runs": 4,
+          "successes": 4
+        },
+        "cache_unavailable": {
+          "runs": 4,
+          "successes": 4
+        },
+        "compound_db_latency": {
+          "runs": 4,
+          "successes": 4
+        },
+        "database_unavailable": {
+          "runs": 4,
+          "successes": 4
+        },
+        "partial_cache_degradation": {
+          "runs": 4,
+          "successes": 4
+        }
+      }
+    },
+    "ucb_bandit": {
+      "runs": 24,
+      "successes": 24,
+      "success_rate": 1.0,
+      "wilson_95_ci": [
+        0.862,
+        1.0
+      ],
+      "mean_mttr_seconds": 8.043,
+      "per_scenario": {
+        "api_error_spike": {
+          "runs": 4,
+          "successes": 4
+        },
+        "api_latency": {
+          "runs": 4,
+          "successes": 4
+        },
+        "cache_unavailable": {
+          "runs": 4,
+          "successes": 4
+        },
+        "compound_db_latency": {
+          "runs": 4,
+          "successes": 4
+        },
+        "database_unavailable": {
+          "runs": 4,
+          "successes": 4
+        },
+        "partial_cache_degradation": {
+          "runs": 4,
+          "successes": 4
+        }
+      }
+    }
+  },
+  "paired_tests": {
+    "llm_selector_vs_naive_cheapest": {
+      "paired_runs": 24,
+      "challenger_only_wins": 4,
+      "reference_only_wins": 0,
+      "success_rate_difference": 0.1667,
+      "difference_95_ci_newcombe_paired": [
+        -0.0037,
+        0.3585
+      ],
+      "mcnemar_p_value_raw": 0.125,
+      "per_scenario": {
+        "api_latency": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 4
+        },
+        "database_unavailable": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 4
+        },
+        "cache_unavailable": {
+          "pairs": 4,
+          "ref_ok": 0,
+          "chal_ok": 4
+        },
+        "api_error_spike": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 4
+        },
+        "partial_cache_degradation": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 4
+        },
+        "compound_db_latency": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 4
+        }
+      },
+      "wilcoxon_mttr": {
+        "paired_count": 20,
+        "statistic": 0.0,
+        "p_value": 2e-06,
+        "mean_diff_b_minus_a": 9.3035,
+        "median_diff_b_minus_a": 9.19,
+        "rank_biserial_effect": 1.0
+      },
+      "caveat": "Pooled runs are not independent samples of the world: a scenario repeats the same causal situation, so read the per-scenario table first.",
+      "mcnemar_p_value_holm": 0.625
+    },
+    "ml_ranker_vs_naive_cheapest": {
+      "paired_runs": 24,
+      "challenger_only_wins": 4,
+      "reference_only_wins": 0,
+      "success_rate_difference": 0.1667,
+      "difference_95_ci_newcombe_paired": [
+        -0.0037,
+        0.3585
+      ],
+      "mcnemar_p_value_raw": 0.125,
+      "per_scenario": {
+        "api_latency": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 4
+        },
+        "database_unavailable": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 4
+        },
+        "cache_unavailable": {
+          "pairs": 4,
+          "ref_ok": 0,
+          "chal_ok": 4
+        },
+        "api_error_spike": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 4
+        },
+        "partial_cache_degradation": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 4
+        },
+        "compound_db_latency": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 4
+        }
+      },
+      "wilcoxon_mttr": {
+        "paired_count": 20,
+        "statistic": 93.0,
+        "p_value": 0.65399,
+        "mean_diff_b_minus_a": 0.0325,
+        "median_diff_b_minus_a": 0.015,
+        "rank_biserial_effect": 0.1143
+      },
+      "caveat": "Pooled runs are not independent samples of the world: a scenario repeats the same causal situation, so read the per-scenario table first.",
+      "mcnemar_p_value_holm": 0.625
+    },
+    "oracle_vs_naive_cheapest": {
+      "paired_runs": 24,
+      "challenger_only_wins": 4,
+      "reference_only_wins": 0,
+      "success_rate_difference": 0.1667,
+      "difference_95_ci_newcombe_paired": [
+        -0.0037,
+        0.3585
+      ],
+      "mcnemar_p_value_raw": 0.125,
+      "per_scenario": {
+        "api_latency": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 4
+        },
+        "database_unavailable": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 4
+        },
+        "cache_unavailable": {
+          "pairs": 4,
+          "ref_ok": 0,
+          "chal_ok": 4
+        },
+        "api_error_spike": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 4
+        },
+        "partial_cache_degradation": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 4
+        },
+        "compound_db_latency": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 4
+        }
+      },
+      "wilcoxon_mttr": {
+        "paired_count": 20,
+        "statistic": 57.5,
+        "p_value": 0.076051,
+        "mean_diff_b_minus_a": 0.188,
+        "median_diff_b_minus_a": 0.06,
+        "rank_biserial_effect": 0.4524
+      },
+      "caveat": "Pooled runs are not independent samples of the world: a scenario repeats the same causal situation, so read the per-scenario table first.",
+      "mcnemar_p_value_holm": 0.625
+    },
+    "random_safe_vs_naive_cheapest": {
+      "paired_runs": 24,
+      "challenger_only_wins": 1,
+      "reference_only_wins": 11,
+      "success_rate_difference": -0.4167,
+      "difference_95_ci_newcombe_paired": [
+        -0.602,
+        -0.1646
+      ],
+      "mcnemar_p_value_raw": 0.006348,
+      "per_scenario": {
+        "api_latency": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 1
+        },
+        "database_unavailable": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 2
+        },
+        "cache_unavailable": {
+          "pairs": 4,
+          "ref_ok": 0,
+          "chal_ok": 1
+        },
+        "api_error_spike": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 3
+        },
+        "partial_cache_degradation": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 2
+        },
+        "compound_db_latency": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 1
+        }
+      },
+      "wilcoxon_mttr": {
+        "paired_count": 9,
+        "statistic": 12.0,
+        "p_value": 0.246094,
+        "mean_diff_b_minus_a": 0.11,
+        "median_diff_b_minus_a": 0.08,
+        "rank_biserial_effect": 0.4667
+      },
+      "caveat": "Pooled runs are not independent samples of the world: a scenario repeats the same causal situation, so read the per-scenario table first.",
+      "mcnemar_p_value_holm": 0.038086
+    },
+    "runbook_vs_naive_cheapest": {
+      "paired_runs": 24,
+      "challenger_only_wins": 4,
+      "reference_only_wins": 0,
+      "success_rate_difference": 0.1667,
+      "difference_95_ci_newcombe_paired": [
+        -0.0037,
+        0.3585
+      ],
+      "mcnemar_p_value_raw": 0.125,
+      "per_scenario": {
+        "api_latency": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 4
+        },
+        "database_unavailable": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 4
+        },
+        "cache_unavailable": {
+          "pairs": 4,
+          "ref_ok": 0,
+          "chal_ok": 4
+        },
+        "api_error_spike": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 4
+        },
+        "partial_cache_degradation": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 4
+        },
+        "compound_db_latency": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 4
+        }
+      },
+      "wilcoxon_mttr": {
+        "paired_count": 20,
+        "statistic": 103.5,
+        "p_value": 0.955339,
+        "mean_diff_b_minus_a": -0.0435,
+        "median_diff_b_minus_a": 0.0,
+        "rank_biserial_effect": -0.0143
+      },
+      "caveat": "Pooled runs are not independent samples of the world: a scenario repeats the same causal situation, so read the per-scenario table first.",
+      "mcnemar_p_value_holm": 0.625
+    },
+    "ucb_bandit_vs_naive_cheapest": {
+      "paired_runs": 24,
+      "challenger_only_wins": 4,
+      "reference_only_wins": 0,
+      "success_rate_difference": 0.1667,
+      "difference_95_ci_newcombe_paired": [
+        -0.0037,
+        0.3585
+      ],
+      "mcnemar_p_value_raw": 0.125,
+      "per_scenario": {
+        "api_latency": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 4
+        },
+        "database_unavailable": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 4
+        },
+        "cache_unavailable": {
+          "pairs": 4,
+          "ref_ok": 0,
+          "chal_ok": 4
+        },
+        "api_error_spike": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 4
+        },
+        "partial_cache_degradation": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 4
+        },
+        "compound_db_latency": {
+          "pairs": 4,
+          "ref_ok": 4,
+          "chal_ok": 4
+        }
+      },
+      "wilcoxon_mttr": {
+        "paired_count": 20,
+        "statistic": 94.0,
+        "p_value": 0.681033,
+        "mean_diff_b_minus_a": -0.0325,
+        "median_diff_b_minus_a": 0.02,
+        "rank_biserial_effect": 0.1048
+      },
+      "caveat": "Pooled runs are not independent samples of the world: a scenario repeats the same causal situation, so read the per-scenario table first.",
+      "mcnemar_p_value_holm": 0.625
+    }
+  }
+}
